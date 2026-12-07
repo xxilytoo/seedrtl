@@ -1,0 +1,262 @@
+{
+  "sequences": [
+    {
+      "name": "case-001",
+      "seed": 2768648097918189661,
+      "operations": [
+        {
+          "op": "read_write",
+          "data": 95
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 175
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "read_write",
+          "data": 111
+        },
+        {
+          "op": "write",
+          "data": 143
+        },
+        {
+          "op": "read_write",
+          "data": 250
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 57
+        },
+        {
+          "op": "read_write",
+          "data": 62
+        },
+        {
+          "op": "read_write",
+          "data": 189
+        },
+        {
+          "op": "write",
+          "data": 104
+        },
+        {
+          "op": "write",
+          "data": 160
+        }
+      ]
+    },
+    {
+      "name": "case-002",
+      "seed": 1911822465221167902,
+      "operations": [
+        {
+          "op": "read_write",
+          "data": 11
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "read_write",
+          "data": 20
+        },
+        {
+          "op": "write",
+          "data": 174
+        },
+        {
+          "op": "write",
+          "data": 108
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 117
+        },
+        {
+          "op": "read_write",
+          "data": 169
+        },
+        {
+          "op": "write",
+          "data": 231
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 193
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 199
+        }
+      ]
+    },
+    {
+      "name": "case-003",
+      "seed": 17528855520879513382,
+      "operations": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 166
+        },
+        {
+          "op": "write",
+          "data": 60
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 158
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 86
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 231
+        },
+        {
+          "op": "write",
+          "data": 221
+        },
+        {
+          "op": "write",
+          "data": 137
+        },
+        {
+          "op": "read_write",
+          "data": 169
+        },
+        {
+          "op": "write",
+          "data": 21
+        },
+        {
+          "op": "write",
+          "data": 246
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 116
+        }
+      ]
+    },
+    {
+      "name": "case-004",
+      "seed": 15303283542799271203,
+      "operations": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 126
+        },
+        {
+          "op": "read_write",
+          "data": 35
+        },
+        {
+          "op": "read_write",
+          "data": 142
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 139
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 174
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 219
+        },
+        {
+          "op": "write",
+          "data": 140
+        },
+        {
+          "op": "read_write",
+          "data": 191
+        },
+        {
+          "op": "write",
+          "data": 95
+        }
+      ]
+    }
+  ]
+}

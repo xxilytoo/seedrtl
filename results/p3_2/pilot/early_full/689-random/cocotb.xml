@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="0" />
+    <testcase name="check_fifo_sequences" classname="verification.cocotb_fifo" file="/Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/verification/cocotb_fifo.py" lineno="52" time="0.043999671936035156" sim_time_ns="7100.0" ratio_time="161364.83949975076">
+      <failure error_type="AssertionError" error_msg="48 FIFO sequence(s) had checker mismatches&#10;assert not [{'actual': {'after_edge': {'o_data': 113, 'o_empty': 0, 'o_fill': 3, 'o_full': 1}, 'before_edge': {'o_data': 113, 'o_...ll': 0}, 'before_edge': {'o_data': 16, 'o_empty': 0, 'o_fill': 2, 'o_full': 0}}, 'expected_read_data': None, ...}, ...]" />
+    </testcase>
+  </testsuite>
+</testsuites>

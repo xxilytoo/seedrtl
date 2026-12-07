@@ -1,0 +1,80 @@
+{
+  "dut": "uart",
+  "variant": "reference",
+  "sequences": [
+    [
+      {
+        "op": "reset"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      }
+    ]
+  ]
+}

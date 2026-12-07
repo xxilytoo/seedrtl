@@ -1,0 +1,10 @@
+[
+  {"op": "reset"},
+  {"op": "write", "data": 255},
+  {"op": "write", "data": 100},
+  {"op": "reset"},
+  {"op": "read"},
+  {"op": "write", "data": 0},
+  {"op": "read"},
+  {"op": "reset"}
+]

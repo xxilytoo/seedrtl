@@ -1,0 +1,136 @@
+[
+  {
+    "operations": [
+      {
+        "op": "byte",
+        "data": 85
+      },
+      {
+        "op": "byte",
+        "data": 170
+      },
+      {
+        "op": "byte",
+        "data": 85
+      }
+    ],
+    "bins": [
+      "alternating_bit_burst",
+      "consecutive_frames",
+      "receive"
+    ],
+    "failure": null
+  },
+  {
+    "operations": [
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 83
+      },
+      {
+        "op": "bad_stop",
+        "data": 21
+      },
+      {
+        "op": "byte",
+        "data": 90
+      },
+      {
+        "op": "ready"
+      }
+    ],
+    "bins": [
+      "frame_error",
+      "overrun",
+      "stall_bad_overrun_drain",
+      "stall_then_ready"
+    ],
+    "failure": null
+  },
+  {
+    "operations": [
+      {
+        "op": "bad_stop",
+        "data": 79
+      },
+      {
+        "op": "abort",
+        "data": 173
+      },
+      {
+        "op": "byte",
+        "data": 0
+      },
+      {
+        "op": "byte",
+        "data": 255
+      }
+    ],
+    "bins": [
+      "abort_busy",
+      "bad_abort_consecutive",
+      "consecutive_frames",
+      "frame_error",
+      "receive",
+      "recover_abort"
+    ],
+    "failure": null
+  },
+  {
+    "operations": [
+      {
+        "op": "abort",
+        "data": 0
+      },
+      {
+        "op": "bad_stop",
+        "data": 0
+      },
+      {
+        "op": "byte",
+        "data": 165
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "byte",
+        "data": 53
+      }
+    ],
+    "bins": [
+      "abort_busy",
+      "frame_error",
+      "receive",
+      "recover_bad_stop"
+    ],
+    "failure": null
+  },
+  {
+    "operations": [
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 3
+      },
+      {
+        "op": "byte",
+        "data": 4
+      },
+      {
+        "op": "ready"
+      }
+    ],
+    "bins": [
+      "overrun",
+      "overrun_then_ready",
+      "stall_then_ready"
+    ],
+    "failure": null
+  }
+]

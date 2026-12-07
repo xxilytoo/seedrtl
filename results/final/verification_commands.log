@@ -1,0 +1,69 @@
++../../work/final-seedrtl/verify_final.sh:8> .venv/bin/python -m pip --disable-pip-version-check check
+WARNING: The directory '/Users/schin/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+No broken requirements found.
++../../work/final-seedrtl/verify_final.sh:9> .venv/bin/python -m pytest -q tests
+.......................................................                  [100%]
+55 passed in 0.06s
++../../work/final-seedrtl/verify_final.sh:10> .venv/bin/python -m experiments.run_fifo replay tests/sequences/basic.json tests/sequences/boundaries.json tests/sequences/reset.json tests/sequences/mixed.json --out /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/../../work/final-seedrtl/regression-day1
+PASS reference: 4 sequence(s), 33/33 operations, 14/14 bins, 370 ns simulated, 0.144 s elapsed, 0 checker failure(s)
+Results in /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/../../work/final-seedrtl/regression-day1
++../../work/final-seedrtl/verify_final.sh:11> cmp results/day1/directed/trace.jsonl /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/../../work/final-seedrtl/regression-day1/trace.jsonl
++../../work/final-seedrtl/verify_final.sh:12> .venv/bin/python -m experiments.llm_seed --replay results/p3_2/llm/generated.json --seed 689 --out /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/../../work/final-seedrtl/regression-p3-2
+{
+  "seed": "llm-001",
+  "status": "pass",
+  "coverage_bins": [
+    "empty_to_nonempty",
+    "full_reached",
+    "full_to_not_full",
+    "read_accepted",
+    "simultaneous_both_accepted",
+    "simultaneous_while_full",
+    "write_accepted",
+    "write_while_full"
+  ],
+  "targets_reached": [
+    "simultaneous_while_full"
+  ],
+  "retained": true,
+  "descendants_executed": 5,
+  "trial_status": "pass",
+  "trial_coverage": 10
+}
++../../work/final-seedrtl/verify_final.sh:13> cmp results/p3_2/llm/rtl/trace.jsonl /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/../../work/final-seedrtl/regression-p3-2/trace.jsonl
++../../work/final-seedrtl/verify_final.sh:14> .venv/bin/python -m experiments.demo --dut fifo --out results/final/demo-fifo
+random · 16 validated operations
+  read → read_write(203) → write(225) → read → reset → reset → read → write(141) → read_write(26) → write(144) → write(135) → read → write(0) → write(196) → read_write(1) → reset
+  RTL and independent checker PASS · 13 bins
+  empty_to_nonempty, full_reached, full_to_not_full, nonempty_to_empty, read_accepted, read_while_empty, reset_while_empty, reset_with_data, simultaneous_both_accepted, simultaneous_while_empty, simultaneous_while_full, write_accepted, write_while_full
+Guided mutation · insert applied to the retained random input
+guided · 17 validated operations
+  read → read_write(203) → write(225) → read → reset → reset → read → write(141) → read_write(26) → write(144) → write(135) → read → read → write(0) → write(196) → read_write(1) → reset
+  RTL and independent checker PASS · 10 bins
+  empty_to_nonempty, nonempty_to_empty, read_accepted, read_while_empty, reset_while_empty, reset_with_data, simultaneous_both_accepted, simultaneous_while_empty, write_accepted, write_burst_then_read_burst
+Replay of a genuine model output · fifo/reference/689-feedback first hit of six_exchanges
+llm · 20 validated operations
+  reset → write(0) → write(1) → write(2) → write(3) → write(4) → write(5) → write(6) → write(7) → write(8) → read_write(0) → read_write(1) → read_write(2) → read_write(3) → read_write(4) → read_write(5) → read_write(6) → read_write(7) → read_write(8) → reset
+  RTL and independent checker PASS · 12 bins
+  empty_to_nonempty, full_reached, full_to_not_full, nonempty_to_empty, read_accepted, reset_while_empty, reset_with_data, simultaneous_both_accepted, simultaneous_while_full, six_exchanges, write_accepted, write_while_full
+LLM seed bins absent from these two comparison cases · six_exchanges
++../../work/final-seedrtl/verify_final.sh:15> .venv/bin/python -m experiments.demo --dut uart --out results/final/demo-uart
+random · 16 validated operations
+  abort(203) → ready → byte(225) → bad_stop(141) → reset → idle → bad_stop(26) → byte(144) → ready → byte(135) → byte(0) → bad_stop(196) → byte(1) → byte(239) → stall → reset
+  RTL and independent checker PASS · 5 bins
+  abort_busy, consecutive_frames, frame_error, receive, recover_bad_stop
+Guided mutation · insert applied to the retained random input
+guided · 17 validated operations
+  abort(203) → ready → stall → byte(225) → bad_stop(141) → reset → idle → bad_stop(26) → byte(144) → ready → byte(135) → byte(0) → bad_stop(196) → byte(1) → byte(239) → stall → reset
+  RTL and independent checker PASS · 6 bins
+  abort_busy, consecutive_frames, frame_error, receive, recover_bad_stop, stall_then_ready
+Replay of a genuine model output · uart/reference/689-initial test 1
+llm · 24 validated operations
+  reset → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle → idle
+  RTL and independent checker PASS · 0 bins
+  
+LLM seed bins absent from these two comparison cases · none
++../../work/final-seedrtl/verify_final.sh:16> .venv/bin/python -m experiments.analyze_study results/final/main
+Audited 80 raw logs and exported five figures.
++../../work/final-seedrtl/verify_final.sh:17> set +x
+Verified 80 trial summaries, 10 paired baseline warmups and both directed fault controls.

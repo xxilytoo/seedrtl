@@ -1,0 +1,70 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Generate one test for a four-entry, eight-bit synchronous FIFO.\nThe test starts empty. Each object drives one rising clock edge.\nUse {\"op\":\"write\",\"data\":17} to write, {\"op\":\"read\"} to read,\n{\"op\":\"read_write\",\"data\":17} to request both on one edge, and {\"op\":\"reset\"} to clear the FIFO.\nData is an integer 0 to 255. Reads at empty and writes at full are ignored. If both enables\nare asserted while full, only the read succeeds. While empty, only the write succeeds.\nAt intermediate occupancy both succeed.\nTarget these two coverage bins, which have not been exercised in this test:\n- simultaneous_while_full: fill all four entries, then request read_write on the next edge.\n- write_burst_then_read_burst: include two consecutive admitted standalone writes\n  immediately followed by two consecutive admitted standalone reads.\nUse at least two distinct data values. Return only a JSON object with one key, \"operations\",\nwhose value is a list of 8 to 16 operation objects. No markdown or explanations.\n"
+    }
+  ],
+  "seed": 689,
+  "temperature": 0,
+  "max_tokens": 600,
+  "stream": false,
+  "response_format": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "operations": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 16,
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "enum": [
+                      "read",
+                      "reset"
+                    ]
+                  }
+                },
+                "required": [
+                  "op"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "enum": [
+                      "write",
+                      "read_write"
+                    ]
+                  },
+                  "data": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 255
+                  }
+                },
+                "required": [
+                  "op",
+                  "data"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "operations"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

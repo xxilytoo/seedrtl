@@ -1,0 +1,374 @@
+{
+  "variant": "reference",
+  "simulator": "Icarus Verilog",
+  "rtl_parameters": {
+    "BW": 8,
+    "LGFLEN": 2,
+    "OPT_ASYNC_READ": 1,
+    "OPT_WRITE_ON_FULL": 0,
+    "OPT_READ_ON_EMPTY": 0
+  },
+  "clock_period_ns": 10,
+  "random_seed": 689,
+  "sequence_count": 12,
+  "operations_requested": 576,
+  "operations_executed": 576,
+  "sequence_results": [
+    {
+      "sequence": "random-001",
+      "seed": 2948310827285095086,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-002",
+      "seed": 6139598613097924848,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-003",
+      "seed": 16752603960499458397,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-004",
+      "seed": 17390975985522486876,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-005",
+      "seed": 14950707571439969477,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-006",
+      "seed": 14553083996229336033,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-007",
+      "seed": 10134641894902175615,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-008",
+      "seed": 12796227358989896932,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-009",
+      "seed": 3798958371495990440,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-010",
+      "seed": 16220006897824637645,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-011",
+      "seed": 7759035699999844549,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-012",
+      "seed": 18327472584804963130,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 5880,
+  "coverage": {
+    "reached": 14,
+    "total": 14,
+    "bins": [
+      {
+        "bin": "write_accepted",
+        "goal": "Successful write",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "read_accepted",
+        "goal": "Successful read",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "empty_to_nonempty",
+        "goal": "Empty to nonempty",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "nonempty_to_empty",
+        "goal": "Nonempty to empty",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "full_reached",
+        "goal": "Full reached",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "full_to_not_full",
+        "goal": "Full to not full",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "read_while_empty",
+        "goal": "Read attempt while empty",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "write_while_full",
+        "goal": "Write attempt while full",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "reset_while_empty",
+        "goal": "Explicit reset while empty",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "reset_with_data",
+        "goal": "Explicit reset while containing data",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "write_burst_then_read_burst",
+        "goal": "At least two accepted writes then two accepted reads",
+        "reached": true,
+        "first_sequence": "random-003"
+      },
+      {
+        "bin": "simultaneous_both_accepted",
+        "goal": "Simultaneous read and write, both accepted",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "simultaneous_while_empty",
+        "goal": "Simultaneous request while empty, write accepted",
+        "reached": true,
+        "first_sequence": "random-001"
+      },
+      {
+        "bin": "simultaneous_while_full",
+        "goal": "Simultaneous request while full, read accepted",
+        "reached": true,
+        "first_sequence": "random-001"
+      }
+    ]
+  },
+  "cocotb_tests": 1,
+  "cocotb_failed_tests": 0,
+  "status": "pass",
+  "overall_execution_seconds": 0.160658
+}

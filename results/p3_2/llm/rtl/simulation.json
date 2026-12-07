@@ -1,0 +1,252 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "llm-001",
+      "seed": null,
+      "operations_requested": 8,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass",
+      "test": 1,
+      "origin": "supplied",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0009737919899635017,
+      "new_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "coverage_after": 8,
+      "new_pool_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "pool_size": 1
+    },
+    {
+      "sequence": "case-002",
+      "seed": 6139598613097924848,
+      "operations_requested": 8,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass",
+      "test": 2,
+      "origin": "mutation",
+      "parent": "llm-001",
+      "mutation": "reorder",
+      "elapsed_seconds": 0.0014523330028168857,
+      "new_bins": [],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 1
+    },
+    {
+      "sequence": "case-003",
+      "seed": 16752603960499458397,
+      "operations_requested": 7,
+      "operations_executed": 7,
+      "simulation_time_ns": 80,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass",
+      "test": 3,
+      "origin": "mutation",
+      "parent": "llm-001",
+      "mutation": "delete",
+      "elapsed_seconds": 0.001814832998206839,
+      "new_bins": [],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 1
+    },
+    {
+      "sequence": "case-004",
+      "seed": 17390975985522486876,
+      "operations_requested": 8,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass",
+      "test": 4,
+      "origin": "mutation",
+      "parent": "llm-001",
+      "mutation": "data",
+      "elapsed_seconds": 0.002199582988396287,
+      "new_bins": [],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 1
+    },
+    {
+      "sequence": "case-005",
+      "seed": 14950707571439969477,
+      "operations_requested": 9,
+      "operations_executed": 9,
+      "simulation_time_ns": 100,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass",
+      "test": 5,
+      "origin": "mutation",
+      "parent": "llm-001",
+      "mutation": "insert",
+      "elapsed_seconds": 0.002640499995322898,
+      "new_bins": [],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 1
+    },
+    {
+      "sequence": "case-006",
+      "seed": 14553083996229336033,
+      "operations_requested": 8,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass",
+      "test": 6,
+      "origin": "mutation",
+      "parent": "llm-001",
+      "mutation": "replace",
+      "elapsed_seconds": 0.003050917002838105,
+      "new_bins": [
+        "nonempty_to_empty",
+        "reset_with_data"
+      ],
+      "coverage_after": 10,
+      "new_pool_bins": [
+        "nonempty_to_empty",
+        "reset_with_data"
+      ],
+      "pool_size": 2
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 540,
+  "trial": {
+    "method": "guided",
+    "first_hits": {
+      "empty_to_nonempty": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "full_reached": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "full_to_not_full": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "read_accepted": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "simultaneous_both_accepted": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "simultaneous_while_full": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "write_accepted": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "write_while_full": {
+        "test": 1,
+        "sequence": "llm-001",
+        "elapsed_seconds": 0.0009737919899635017
+      },
+      "nonempty_to_empty": {
+        "test": 6,
+        "sequence": "case-006",
+        "elapsed_seconds": 0.003050917002838105
+      },
+      "reset_with_data": {
+        "test": 6,
+        "sequence": "case-006",
+        "elapsed_seconds": 0.003050917002838105
+      }
+    },
+    "first_failure": null,
+    "retained_seeds": 2,
+    "trial_seconds": 0.003050917002838105
+  }
+}

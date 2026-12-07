@@ -1,0 +1,132 @@
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/.venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 0
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/.venv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running verification.cocotb_fifo.check_fifo_sequences (1/1)
+   140.00ns ERROR    cocotb.sfifo                       case-001, seed=13299680225640489858, operation index 12, cycle 14: after_edge o_full expected 0, actual 1
+   140.00ns INFO     cocotb.sfifo                       case-001: fail (13/16 operations, 7 bins)
+   270.00ns ERROR    cocotb.sfifo                       case-002, seed=17970958348952564693, operation index 11, cycle 27: after_edge o_full expected 0, actual 1
+   270.00ns INFO     cocotb.sfifo                       case-002: fail (12/16 operations, 6 bins)
+   380.00ns ERROR    cocotb.sfifo                       case-003, seed=8718512904153162611, operation index 9, cycle 38: after_edge o_full expected 0, actual 1
+   380.00ns INFO     cocotb.sfifo                       case-003: fail (10/16 operations, 8 bins)
+   420.00ns ERROR    cocotb.sfifo                       case-004, seed=14582437133006298527, operation index 2, cycle 42: after_edge o_full expected 0, actual 1
+   420.00ns INFO     cocotb.sfifo                       case-004: fail (3/16 operations, 2 bins)
+   580.00ns ERROR    cocotb.sfifo                       case-005, seed=14520059271453616446, operation index 14, cycle 58: after_edge o_full expected 0, actual 1
+   580.00ns INFO     cocotb.sfifo                       case-005: fail (15/16 operations, 8 bins)
+   750.00ns INFO     cocotb.sfifo                       case-006: pass (16/16 operations, 8 bins)
+   810.00ns ERROR    cocotb.sfifo                       case-007, seed=5622849262324598138, operation index 4, cycle 81: after_edge o_full expected 0, actual 1
+   810.00ns INFO     cocotb.sfifo                       case-007: fail (5/16 operations, 5 bins)
+   880.00ns ERROR    cocotb.sfifo                       case-008, seed=601769382443350614, operation index 5, cycle 88: after_edge o_full expected 0, actual 1
+   880.00ns INFO     cocotb.sfifo                       case-008: fail (6/16 operations, 6 bins)
+   940.00ns ERROR    cocotb.sfifo                       case-009, seed=15611757768217112087, operation index 4, cycle 94: after_edge o_full expected 0, actual 1
+   940.00ns INFO     cocotb.sfifo                       case-009: fail (5/16 operations, 6 bins)
+  1030.00ns ERROR    cocotb.sfifo                       case-010, seed=12428180621751016513, operation index 7, cycle 103: after_edge o_full expected 0, actual 1
+  1030.00ns INFO     cocotb.sfifo                       case-010: fail (8/16 operations, 6 bins)
+  1200.00ns INFO     cocotb.sfifo                       case-011: pass (16/16 operations, 6 bins)
+  1240.00ns ERROR    cocotb.sfifo                       case-012, seed=3984968788976530132, operation index 2, cycle 124: after_edge o_full expected 0, actual 1
+  1240.00ns INFO     cocotb.sfifo                       case-012: fail (3/16 operations, 4 bins)
+  1280.00ns ERROR    cocotb.sfifo                       case-013, seed=14735066922687349250, operation index 2, cycle 128: after_edge o_full expected 0, actual 1
+  1280.00ns INFO     cocotb.sfifo                       case-013: fail (3/16 operations, 4 bins)
+  1450.00ns INFO     cocotb.sfifo                       case-014: pass (16/16 operations, 8 bins)
+  1600.00ns ERROR    cocotb.sfifo                       case-015, seed=9990810245557008703, operation index 13, cycle 160: after_edge o_full expected 0, actual 1
+  1600.00ns INFO     cocotb.sfifo                       case-015: fail (14/16 operations, 7 bins)
+  1770.00ns INFO     cocotb.sfifo                       case-016: pass (16/16 operations, 8 bins)
+  1940.00ns INFO     cocotb.sfifo                       case-017: pass (16/16 operations, 8 bins)
+  2070.00ns ERROR    cocotb.sfifo                       case-018, seed=9085347309178318405, operation index 11, cycle 207: after_edge o_full expected 0, actual 1
+  2070.00ns INFO     cocotb.sfifo                       case-018: fail (12/16 operations, 5 bins)
+  2110.00ns ERROR    cocotb.sfifo                       case-019, seed=3153325504279157526, operation index 2, cycle 211: after_edge o_full expected 0, actual 1
+  2110.00ns INFO     cocotb.sfifo                       case-019: fail (3/16 operations, 2 bins)
+  2280.00ns INFO     cocotb.sfifo                       case-020: pass (16/16 operations, 7 bins)
+  2340.00ns ERROR    cocotb.sfifo                       case-021, seed=18166539273935230606, operation index 4, cycle 234: after_edge o_full expected 0, actual 1
+  2340.00ns INFO     cocotb.sfifo                       case-021: fail (5/16 operations, 4 bins)
+  2410.00ns ERROR    cocotb.sfifo                       case-022, seed=975835189277748784, operation index 5, cycle 241: after_edge o_full expected 0, actual 1
+  2410.00ns INFO     cocotb.sfifo                       case-022: fail (6/16 operations, 5 bins)
+  2510.00ns ERROR    cocotb.sfifo                       case-023, seed=15578526734664282700, operation index 8, cycle 251: after_edge o_full expected 0, actual 1
+  2510.00ns INFO     cocotb.sfifo                       case-023: fail (9/16 operations, 6 bins)
+  2680.00ns INFO     cocotb.sfifo                       case-024: pass (16/16 operations, 10 bins)
+  2850.00ns INFO     cocotb.sfifo                       case-025: pass (16/16 operations, 6 bins)
+  3020.00ns ERROR    cocotb.sfifo                       case-026, seed=13176848926074912994, operation index 15, cycle 302: after_edge o_full expected 0, actual 1
+  3020.00ns INFO     cocotb.sfifo                       case-026: fail (16/16 operations, 8 bins)
+  3080.00ns ERROR    cocotb.sfifo                       case-027, seed=14708966632399252294, operation index 4, cycle 308: after_edge o_full expected 0, actual 1
+  3080.00ns INFO     cocotb.sfifo                       case-027: fail (5/16 operations, 6 bins)
+  3250.00ns INFO     cocotb.sfifo                       case-028: pass (16/16 operations, 7 bins)
+  3420.00ns INFO     cocotb.sfifo                       case-029: pass (16/16 operations, 8 bins)
+  3460.00ns ERROR    cocotb.sfifo                       case-030, seed=16213491405770735513, operation index 2, cycle 346: after_edge o_full expected 0, actual 1
+  3460.00ns INFO     cocotb.sfifo                       case-030: fail (3/16 operations, 2 bins)
+  3600.00ns ERROR    cocotb.sfifo                       case-031, seed=12535276995434295042, operation index 12, cycle 360: after_edge o_full expected 0, actual 1
+  3600.00ns INFO     cocotb.sfifo                       case-031: fail (13/16 operations, 8 bins)
+  3770.00ns INFO     cocotb.sfifo                       case-032: pass (16/16 operations, 8 bins)
+  3840.00ns ERROR    cocotb.sfifo                       case-033, seed=5284568410435743603, operation index 5, cycle 384: after_edge o_full expected 0, actual 1
+  3840.00ns INFO     cocotb.sfifo                       case-033: fail (6/16 operations, 6 bins)
+  4010.00ns INFO     cocotb.sfifo                       case-034: pass (16/16 operations, 8 bins)
+  4100.00ns ERROR    cocotb.sfifo                       case-035, seed=177112631535351937, operation index 7, cycle 410: after_edge o_full expected 0, actual 1
+  4100.00ns INFO     cocotb.sfifo                       case-035: fail (8/16 operations, 6 bins)
+  4170.00ns ERROR    cocotb.sfifo                       case-036, seed=10265448350420785978, operation index 5, cycle 417: after_edge o_full expected 0, actual 1
+  4170.00ns INFO     cocotb.sfifo                       case-036: fail (6/16 operations, 6 bins)
+  4240.00ns ERROR    cocotb.sfifo                       case-037, seed=1599597725844169077, operation index 5, cycle 424: after_edge o_full expected 0, actual 1
+  4240.00ns INFO     cocotb.sfifo                       case-037: fail (6/16 operations, 4 bins)
+  4340.00ns ERROR    cocotb.sfifo                       case-038, seed=3910133281717932244, operation index 8, cycle 434: after_edge o_full expected 0, actual 1
+  4340.00ns INFO     cocotb.sfifo                       case-038: fail (9/16 operations, 7 bins)
+  4490.00ns ERROR    cocotb.sfifo                       case-039, seed=5312486020739106988, operation index 13, cycle 449: after_edge o_full expected 0, actual 1
+  4490.00ns INFO     cocotb.sfifo                       case-039: fail (14/16 operations, 9 bins)
+  4570.00ns ERROR    cocotb.sfifo                       case-040, seed=1107121868322984159, operation index 6, cycle 457: after_edge o_full expected 0, actual 1
+  4570.00ns INFO     cocotb.sfifo                       case-040: fail (7/16 operations, 8 bins)
+  4730.00ns ERROR    cocotb.sfifo                       case-041, seed=12143646785399711842, operation index 14, cycle 473: after_edge o_full expected 0, actual 1
+  4730.00ns INFO     cocotb.sfifo                       case-041: fail (15/16 operations, 10 bins)
+  4880.00ns ERROR    cocotb.sfifo                       case-042, seed=692858252832963753, operation index 13, cycle 488: after_edge o_full expected 0, actual 1
+  4880.00ns INFO     cocotb.sfifo                       case-042: fail (14/16 operations, 7 bins)
+  5000.00ns ERROR    cocotb.sfifo                       case-043, seed=13552958694845482062, operation index 10, cycle 500: after_edge o_full expected 0, actual 1
+  5000.00ns INFO     cocotb.sfifo                       case-043: fail (11/16 operations, 6 bins)
+  5140.00ns ERROR    cocotb.sfifo                       case-044, seed=8380492543848320570, operation index 12, cycle 514: after_edge o_full expected 0, actual 1
+  5140.00ns INFO     cocotb.sfifo                       case-044: fail (13/16 operations, 8 bins)
+  5310.00ns INFO     cocotb.sfifo                       case-045: pass (16/16 operations, 9 bins)
+  5480.00ns INFO     cocotb.sfifo                       case-046: pass (16/16 operations, 7 bins)
+  5650.00ns INFO     cocotb.sfifo                       case-047: pass (16/16 operations, 8 bins)
+  5690.00ns ERROR    cocotb.sfifo                       case-048, seed=18146420015340969832, operation index 2, cycle 569: after_edge o_full expected 0, actual 1
+  5690.00ns INFO     cocotb.sfifo                       case-048: fail (3/16 operations, 4 bins)
+  5860.00ns INFO     cocotb.sfifo                       case-049: pass (16/16 operations, 7 bins)
+  5900.00ns ERROR    cocotb.sfifo                       case-050, seed=5559709417942057464, operation index 2, cycle 590: after_edge o_full expected 0, actual 1
+  5900.00ns INFO     cocotb.sfifo                       case-050: fail (3/16 operations, 4 bins)
+  5950.00ns ERROR    cocotb.sfifo                       case-051, seed=10894425526913028710, operation index 3, cycle 595: after_edge o_full expected 0, actual 1
+  5950.00ns INFO     cocotb.sfifo                       case-051: fail (4/16 operations, 4 bins)
+  6000.00ns ERROR    cocotb.sfifo                       case-052, seed=16681229567232364670, operation index 3, cycle 600: after_edge o_full expected 0, actual 1
+  6000.00ns INFO     cocotb.sfifo                       case-052: fail (4/16 operations, 4 bins)
+  6050.00ns ERROR    cocotb.sfifo                       case-053, seed=3975775722626559737, operation index 3, cycle 605: after_edge o_full expected 0, actual 1
+  6050.00ns INFO     cocotb.sfifo                       case-053: fail (4/16 operations, 4 bins)
+  6090.00ns ERROR    cocotb.sfifo                       case-054, seed=13225782562418025652, operation index 2, cycle 609: after_edge o_full expected 0, actual 1
+  6090.00ns INFO     cocotb.sfifo                       case-054: fail (3/16 operations, 2 bins)
+  6220.00ns ERROR    cocotb.sfifo                       case-055, seed=15593490443335211336, operation index 11, cycle 622: after_edge o_full expected 0, actual 1
+  6220.00ns INFO     cocotb.sfifo                       case-055: fail (12/16 operations, 6 bins)
+  6260.00ns ERROR    cocotb.sfifo                       case-056, seed=9416754696809435529, operation index 2, cycle 626: after_edge o_full expected 0, actual 1
+  6260.00ns INFO     cocotb.sfifo                       case-056: fail (3/16 operations, 2 bins)
+  6350.00ns ERROR    cocotb.sfifo                       case-057, seed=12376866450224207747, operation index 7, cycle 635: after_edge o_full expected 0, actual 1
+  6350.00ns INFO     cocotb.sfifo                       case-057: fail (8/16 operations, 7 bins)
+  6450.00ns ERROR    cocotb.sfifo                       case-058, seed=866779059212505174, operation index 8, cycle 645: after_edge o_full expected 0, actual 1
+  6450.00ns INFO     cocotb.sfifo                       case-058: fail (9/16 operations, 5 bins)
+  6620.00ns INFO     cocotb.sfifo                       case-059: pass (16/16 operations, 8 bins)
+  6680.00ns ERROR    cocotb.sfifo                       case-060, seed=8742328298049186555, operation index 4, cycle 668: after_edge o_full expected 0, actual 1
+  6680.00ns INFO     cocotb.sfifo                       case-060: fail (5/16 operations, 4 bins)
+  6730.00ns ERROR    cocotb.sfifo                       case-061, seed=7986959840791101386, operation index 3, cycle 673: after_edge o_full expected 0, actual 1
+  6730.00ns INFO     cocotb.sfifo                       case-061: fail (4/16 operations, 6 bins)
+  6900.00ns INFO     cocotb.sfifo                       case-062: pass (16/16 operations, 8 bins)
+  6960.00ns ERROR    cocotb.sfifo                       case-063, seed=1638044582571399507, operation index 4, cycle 696: after_edge o_full expected 0, actual 1
+  6960.00ns INFO     cocotb.sfifo                       case-063: fail (5/16 operations, 5 bins)
+  7090.00ns ERROR    cocotb.sfifo                       case-064, seed=7033836072455001520, operation index 11, cycle 709: after_edge o_full expected 0, actual 1
+  7090.00ns INFO     cocotb.sfifo                       case-064: fail (12/16 operations, 7 bins)
+  7090.00ns WARNING  ..o_sequences.check_fifo_sequences 46 FIFO sequence(s) had checker mismatches
+                                                        assert not [{'actual': {'after_edge': {'o_data': 86, 'o_empty': 0, 'o_fill': 3, 'o_full': 1}, 'before_edge': {'o_data': 86, 'o_em...l': 0}, 'before_edge': {'o_data': 146, 'o_empty': 0, 'o_fill': 2, 'o_full': 0}}, 'expected_read_data': None, ...}, ...]
+                                                        Traceback (most recent call last):
+                                                          File "/Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/verification/cocotb_fifo.py", line 169, in check_fifo_sequences
+                                                            assert not failures, f"{len(failures)} FIFO sequence(s) had checker mismatches"
+                                                        AssertionError: 46 FIFO sequence(s) had checker mismatches
+                                                        assert not [{'actual': {'after_edge': {'o_data': 86, 'o_empty': 0, 'o_fill': 3, 'o_full': 1}, 'before_edge': {'o_data': 86, 'o_em...l': 0}, 'before_edge': {'o_data': 146, 'o_empty': 0, 'o_fill': 2, 'o_full': 0}}, 'expected_read_data': None, ...}, ...]
+  7090.00ns WARNING  cocotb.regression                  verification.cocotb_fifo.check_fifo_sequences failed
+  7090.00ns INFO     cocotb.regression                  *******************************************************************************************************
+                                                        ** TEST                                           STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *******************************************************************************************************
+                                                        ** verification.cocotb_fifo.check_fifo_sequences   FAIL        7090.00           0.04     161772.21  **
+                                                        *******************************************************************************************************
+                                                        ** TESTS=1 PASS=0 FAIL=1 SKIP=0                                7090.00           0.05     152749.69  **
+                                                        *******************************************************************************************************

@@ -1,0 +1,125 @@
+{
+  "sequences": [
+    {
+      "name": "case-006",
+      "seed": 3627025997959337183,
+      "operations": [
+        {
+          "op": "read_write",
+          "data": 158
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 209
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 213
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 70
+        },
+        {
+          "op": "read_write",
+          "data": 92
+        },
+        {
+          "op": "write",
+          "data": 1
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 36
+        }
+      ]
+    },
+    {
+      "name": "case-010",
+      "seed": 5176281952241592127,
+      "operations": [
+        {
+          "op": "read_write",
+          "data": 5
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 119
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 178
+        },
+        {
+          "op": "write",
+          "data": 194
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 65
+        },
+        {
+          "op": "write",
+          "data": 218
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        }
+      ]
+    }
+  ]
+}

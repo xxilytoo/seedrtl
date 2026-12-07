@@ -1,0 +1,70 @@
+{
+  "sequences": [
+    {
+      "name": "case-012",
+      "seed": 3984968788976530132,
+      "operations": [
+        {
+          "op": "read_write",
+          "data": 205
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 7
+        },
+        {
+          "op": "write",
+          "data": 6
+        },
+        {
+          "op": "write",
+          "data": 79
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 90
+        },
+        {
+          "op": "write",
+          "data": 51
+        },
+        {
+          "op": "write",
+          "data": 187
+        },
+        {
+          "op": "write",
+          "data": 135
+        },
+        {
+          "op": "write",
+          "data": 231
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 239
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    }
+  ]
+}

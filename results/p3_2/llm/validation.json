@@ -1,0 +1,22 @@
+{
+  "requested_model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "endpoint": "http://127.0.0.1:18089/v1/chat/completions",
+  "target_bins": [
+    "simultaneous_while_full",
+    "write_burst_then_read_burst"
+  ],
+  "response_seconds": 2.486078166984953,
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 256,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "provider_cost_usd": 0,
+  "accepted": true,
+  "operations": 8
+}

@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="0" />
+    <testcase name="check_fifo_sequences" classname="verification.cocotb_fifo" file="/Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/verification/cocotb_fifo.py" lineno="52" time="0.0012652873992919922" sim_time_ns="50.0" ratio_time="39516.71377426041" />
+  </testsuite>
+</testsuites>

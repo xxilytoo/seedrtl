@@ -1,0 +1,6758 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "case-001",
+      "seed": 13299680225640489858,
+      "operations_requested": 16,
+      "operations_executed": 13,
+      "simulation_time_ns": 140,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0011221669847145677,
+      "new_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "coverage_after": 7,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-002",
+      "seed": 17970958348952564693,
+      "operations_requested": 16,
+      "operations_executed": 12,
+      "simulation_time_ns": 130,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 2,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0018784169806167483,
+      "new_bins": [
+        "reset_while_empty"
+      ],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-003",
+      "seed": 8718512904153162611,
+      "operations_requested": 16,
+      "operations_executed": 10,
+      "simulation_time_ns": 110,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 3,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0024984999909065664,
+      "new_bins": [],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-004",
+      "seed": 14582437133006298527,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 4,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.002841124980477616,
+      "new_bins": [],
+      "coverage_after": 8,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-005",
+      "seed": 14520059271453616446,
+      "operations_requested": 16,
+      "operations_executed": 15,
+      "simulation_time_ns": 160,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 5,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.00365279198740609,
+      "new_bins": [
+        "reset_with_data"
+      ],
+      "coverage_after": 9,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-006",
+      "seed": 10853286669987583037,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass",
+      "test": 6,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.004436999995959923,
+      "new_bins": [
+        "write_burst_then_read_burst"
+      ],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-007",
+      "seed": 5622849262324598138,
+      "operations_requested": 16,
+      "operations_executed": 5,
+      "simulation_time_ns": 60,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 7,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.004865666996920481,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-008",
+      "seed": 601769382443350614,
+      "operations_requested": 16,
+      "operations_executed": 6,
+      "simulation_time_ns": 70,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 8,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0053005419904366136,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-009",
+      "seed": 15611757768217112087,
+      "operations_requested": 16,
+      "operations_executed": 5,
+      "simulation_time_ns": 60,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 9,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0057117079850286245,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-010",
+      "seed": 12428180621751016513,
+      "operations_requested": 16,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 10,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0062386670033447444,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-011",
+      "seed": 9039286777699299875,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 11,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.006976667005801573,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-012",
+      "seed": 3984968788976530132,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 12,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.00730445800581947,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-013",
+      "seed": 14735066922687349250,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 13,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.007644875004189089,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-014",
+      "seed": 7688153120627905148,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 14,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.008403207990340889,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-015",
+      "seed": 9990810245557008703,
+      "operations_requested": 16,
+      "operations_executed": 14,
+      "simulation_time_ns": 150,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "fail",
+      "test": 15,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.009188333002384752,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-016",
+      "seed": 16507519758057233857,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 16,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.009903416997985914,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-017",
+      "seed": 16159106643442546720,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 17,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.010698291996959597,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-018",
+      "seed": 9085347309178318405,
+      "operations_requested": 16,
+      "operations_executed": 12,
+      "simulation_time_ns": 130,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "reset_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 18,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.011449874989921227,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-019",
+      "seed": 3153325504279157526,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 19,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.01178133298526518,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-020",
+      "seed": 25806461775429098,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 20,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.01251124998088926,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-021",
+      "seed": 18166539273935230606,
+      "operations_requested": 16,
+      "operations_executed": 5,
+      "simulation_time_ns": 60,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 21,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.012926041992614046,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-022",
+      "seed": 975835189277748784,
+      "operations_requested": 16,
+      "operations_executed": 6,
+      "simulation_time_ns": 70,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 22,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.013380332995438948,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-023",
+      "seed": 15578526734664282700,
+      "operations_requested": 16,
+      "operations_executed": 9,
+      "simulation_time_ns": 100,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 23,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.013961457996629179,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-024",
+      "seed": 8791845202158963378,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass",
+      "test": 24,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.014711541996803135,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-025",
+      "seed": 16007968106784149121,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 25,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.015454666980076581,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-026",
+      "seed": 13176848926074912994,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 26,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.016329499980201945,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-027",
+      "seed": 14708966632399252294,
+      "operations_requested": 16,
+      "operations_executed": 5,
+      "simulation_time_ns": 60,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 27,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.016749125003116205,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-028",
+      "seed": 11547372695709631131,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass",
+      "test": 28,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.017515749990707263,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-029",
+      "seed": 9550782808796805595,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 29,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.018272749992320314,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-030",
+      "seed": 16213491405770735513,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 30,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.018644583004061133,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-031",
+      "seed": 12535276995434295042,
+      "operations_requested": 16,
+      "operations_executed": 13,
+      "simulation_time_ns": 140,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "fail",
+      "test": 31,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.019407582993153483,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-032",
+      "seed": 6299248141647691556,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 32,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.020123291993513703,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-033",
+      "seed": 5284568410435743603,
+      "operations_requested": 16,
+      "operations_executed": 6,
+      "simulation_time_ns": 70,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 33,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.02059549998375587,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-034",
+      "seed": 7745127330133486113,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 34,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.0213598329864908,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-035",
+      "seed": 177112631535351937,
+      "operations_requested": 16,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 35,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.02191391697851941,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-036",
+      "seed": 10265448350420785978,
+      "operations_requested": 16,
+      "operations_executed": 6,
+      "simulation_time_ns": 70,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 36,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.022406082978704944,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-037",
+      "seed": 1599597725844169077,
+      "operations_requested": 16,
+      "operations_executed": 6,
+      "simulation_time_ns": 70,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 37,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.022862082987558097,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-038",
+      "seed": 3910133281717932244,
+      "operations_requested": 16,
+      "operations_executed": 9,
+      "simulation_time_ns": 100,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 38,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.02345099998638034,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-039",
+      "seed": 5312486020739106988,
+      "operations_requested": 16,
+      "operations_executed": 14,
+      "simulation_time_ns": 150,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 39,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.024229667003965005,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-040",
+      "seed": 1107121868322984159,
+      "operations_requested": 16,
+      "operations_executed": 7,
+      "simulation_time_ns": 80,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 40,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.024741332978010178,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-041",
+      "seed": 12143646785399711842,
+      "operations_requested": 16,
+      "operations_executed": 15,
+      "simulation_time_ns": 160,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "fail",
+      "test": 41,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.025613499979954213,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-042",
+      "seed": 692858252832963753,
+      "operations_requested": 16,
+      "operations_executed": 14,
+      "simulation_time_ns": 150,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 42,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.026406416989630088,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-043",
+      "seed": 13552958694845482062,
+      "operations_requested": 16,
+      "operations_executed": 11,
+      "simulation_time_ns": 120,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 43,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.02704174999962561,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-044",
+      "seed": 8380492543848320570,
+      "operations_requested": 16,
+      "operations_executed": 13,
+      "simulation_time_ns": 140,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 44,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.027797916991403326,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-045",
+      "seed": 10799631588461182769,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 45,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.02856799997971393,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-046",
+      "seed": 16069979269106536697,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 46,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.029313167004147545,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-047",
+      "seed": 10433653621116139705,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass",
+      "test": 47,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.030054749979171902,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-048",
+      "seed": 18146420015340969832,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 48,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.030399957991903648,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-049",
+      "seed": 10407660265582898623,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass",
+      "test": 49,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.031132457981584594,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-050",
+      "seed": 5559709417942057464,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 50,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03147175000049174,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-051",
+      "seed": 10894425526913028710,
+      "operations_requested": 16,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 51,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.031839792005484924,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-052",
+      "seed": 16681229567232364670,
+      "operations_requested": 16,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 52,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.032244417001493275,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-053",
+      "seed": 3975775722626559737,
+      "operations_requested": 16,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 53,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03260791700449772,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-054",
+      "seed": 13225782562418025652,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 54,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03292245799093507,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-055",
+      "seed": 15593490443335211336,
+      "operations_requested": 16,
+      "operations_executed": 12,
+      "simulation_time_ns": 130,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "fail",
+      "test": 55,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.033676041988655925,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-056",
+      "seed": 9416754696809435529,
+      "operations_requested": 16,
+      "operations_executed": 3,
+      "simulation_time_ns": 40,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 56,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03398441697936505,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-057",
+      "seed": 12376866450224207747,
+      "operations_requested": 16,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 57,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03453216698835604,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-058",
+      "seed": 866779059212505174,
+      "operations_requested": 16,
+      "operations_executed": 9,
+      "simulation_time_ns": 100,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 58,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03509670798666775,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-059",
+      "seed": 1889929126136520336,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass",
+      "test": 59,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03583770798286423,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-060",
+      "seed": 8742328298049186555,
+      "operations_requested": 16,
+      "operations_executed": 5,
+      "simulation_time_ns": 60,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 60,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03625966698746197,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-061",
+      "seed": 7986959840791101386,
+      "operations_requested": 16,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 61,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.036614582990296185,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-062",
+      "seed": 15723161748990175985,
+      "operations_requested": 16,
+      "operations_executed": 16,
+      "simulation_time_ns": 170,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass",
+      "test": 62,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03739099999074824,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-063",
+      "seed": 1638044582571399507,
+      "operations_requested": 16,
+      "operations_executed": 5,
+      "simulation_time_ns": 60,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_accepted",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 63,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03782087500439957,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    },
+    {
+      "sequence": "case-064",
+      "seed": 7033836072455001520,
+      "operations_requested": 16,
+      "operations_executed": 12,
+      "simulation_time_ns": 130,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "fail",
+      "test": 64,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "elapsed_seconds": 0.03852362500037998,
+      "new_bins": [],
+      "coverage_after": 10,
+      "new_pool_bins": [],
+      "pool_size": 0
+    }
+  ],
+  "checker_failures": [
+    {
+      "sequence": "case-001",
+      "seed": 13299680225640489858,
+      "operation_index": 12,
+      "cycle": 14,
+      "rising_edge_ns": 135,
+      "operation": {
+        "op": "write",
+        "data": 121
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 86
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 86
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 86
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 86
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-001.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 153
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 223
+        },
+        {
+          "op": "read_write",
+          "data": 225
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 118
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 104
+        },
+        {
+          "op": "write",
+          "data": 86
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 84
+        },
+        {
+          "op": "write",
+          "data": 121
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 240
+        },
+        {
+          "op": "write",
+          "data": 148
+        }
+      ]
+    },
+    {
+      "sequence": "case-002",
+      "seed": 17970958348952564693,
+      "operation_index": 11,
+      "cycle": 27,
+      "rising_edge_ns": 265,
+      "operation": {
+        "op": "write",
+        "data": 254
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 44
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 44
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 44
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 44
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-002.json",
+      "test_sequence": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 141
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 121
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 135
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 44
+        },
+        {
+          "op": "write",
+          "data": 139
+        },
+        {
+          "op": "write",
+          "data": 254
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 105
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 57
+        }
+      ]
+    },
+    {
+      "sequence": "case-003",
+      "seed": 8718512904153162611,
+      "operation_index": 9,
+      "cycle": 38,
+      "rising_edge_ns": 375,
+      "operation": {
+        "op": "write",
+        "data": 252
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 73
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 73
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 73
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 73
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-003.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 220
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 32
+        },
+        {
+          "op": "read_write",
+          "data": 73
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 252
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 213
+        },
+        {
+          "op": "write",
+          "data": 148
+        },
+        {
+          "op": "write",
+          "data": 73
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-004",
+      "seed": 14582437133006298527,
+      "operation_index": 2,
+      "cycle": 42,
+      "rising_edge_ns": 415,
+      "operation": {
+        "op": "write",
+        "data": 128
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 161
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 161
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 161
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 161
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-004.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 161
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "write",
+          "data": 128
+        },
+        {
+          "op": "write",
+          "data": 250
+        },
+        {
+          "op": "write",
+          "data": 177
+        },
+        {
+          "op": "read_write",
+          "data": 39
+        },
+        {
+          "op": "write",
+          "data": 159
+        },
+        {
+          "op": "read_write",
+          "data": 155
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 238
+        },
+        {
+          "op": "read_write",
+          "data": 214
+        },
+        {
+          "op": "write",
+          "data": 11
+        }
+      ]
+    },
+    {
+      "sequence": "case-005",
+      "seed": 14520059271453616446,
+      "operation_index": 14,
+      "cycle": 58,
+      "rising_edge_ns": 575,
+      "operation": {
+        "op": "write",
+        "data": 92
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 111
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 111
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 111
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 111
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-005.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 21
+        },
+        {
+          "op": "write",
+          "data": 117
+        },
+        {
+          "op": "read_write",
+          "data": 15
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 153
+        },
+        {
+          "op": "write",
+          "data": 52
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 117
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 6
+        },
+        {
+          "op": "write",
+          "data": 111
+        },
+        {
+          "op": "read_write",
+          "data": 37
+        },
+        {
+          "op": "write",
+          "data": 92
+        },
+        {
+          "op": "read_write",
+          "data": 90
+        }
+      ]
+    },
+    {
+      "sequence": "case-007",
+      "seed": 5622849262324598138,
+      "operation_index": 4,
+      "cycle": 81,
+      "rising_edge_ns": 805,
+      "operation": {
+        "op": "write",
+        "data": 230
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 146
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 146
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 146
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 146
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-007.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 167
+        },
+        {
+          "op": "read_write",
+          "data": 146
+        },
+        {
+          "op": "write",
+          "data": 197
+        },
+        {
+          "op": "write",
+          "data": 230
+        },
+        {
+          "op": "write",
+          "data": 247
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 54
+        },
+        {
+          "op": "write",
+          "data": 104
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    },
+    {
+      "sequence": "case-008",
+      "seed": 601769382443350614,
+      "operation_index": 5,
+      "cycle": 88,
+      "rising_edge_ns": 875,
+      "operation": {
+        "op": "write",
+        "data": 130
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 75
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 75
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 75
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 75
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-008.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 138
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 75
+        },
+        {
+          "op": "write",
+          "data": 157
+        },
+        {
+          "op": "write",
+          "data": 130
+        },
+        {
+          "op": "read_write",
+          "data": 157
+        },
+        {
+          "op": "write",
+          "data": 155
+        },
+        {
+          "op": "read_write",
+          "data": 80
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "read_write",
+          "data": 252
+        },
+        {
+          "op": "write",
+          "data": 62
+        },
+        {
+          "op": "write",
+          "data": 18
+        }
+      ]
+    },
+    {
+      "sequence": "case-009",
+      "seed": 15611757768217112087,
+      "operation_index": 4,
+      "cycle": 94,
+      "rising_edge_ns": 935,
+      "operation": {
+        "op": "write",
+        "data": 129
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 14
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 14
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 14
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 14
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-009.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 100
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 14
+        },
+        {
+          "op": "write",
+          "data": 151
+        },
+        {
+          "op": "write",
+          "data": 129
+        },
+        {
+          "op": "read_write",
+          "data": 11
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 110
+        },
+        {
+          "op": "write",
+          "data": 76
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 185
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 129
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 164
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-010",
+      "seed": 12428180621751016513,
+      "operation_index": 7,
+      "cycle": 103,
+      "rising_edge_ns": 1025,
+      "operation": {
+        "op": "write",
+        "data": 173
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 21
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 21
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 21
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 21
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-010.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 183
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 62
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 21
+        },
+        {
+          "op": "write",
+          "data": 51
+        },
+        {
+          "op": "write",
+          "data": 173
+        },
+        {
+          "op": "read_write",
+          "data": 85
+        },
+        {
+          "op": "write",
+          "data": 52
+        },
+        {
+          "op": "read_write",
+          "data": 228
+        },
+        {
+          "op": "read_write",
+          "data": 23
+        },
+        {
+          "op": "read_write",
+          "data": 14
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 47
+        },
+        {
+          "op": "write",
+          "data": 115
+        }
+      ]
+    },
+    {
+      "sequence": "case-012",
+      "seed": 3984968788976530132,
+      "operation_index": 2,
+      "cycle": 124,
+      "rising_edge_ns": 1235,
+      "operation": {
+        "op": "write",
+        "data": 7
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 205
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 205
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 205
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 205
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-012.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 205
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 7
+        },
+        {
+          "op": "write",
+          "data": 6
+        },
+        {
+          "op": "write",
+          "data": 79
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 90
+        },
+        {
+          "op": "write",
+          "data": 51
+        },
+        {
+          "op": "write",
+          "data": 187
+        },
+        {
+          "op": "write",
+          "data": 135
+        },
+        {
+          "op": "write",
+          "data": 231
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 239
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    },
+    {
+      "sequence": "case-013",
+      "seed": 14735066922687349250,
+      "operation_index": 2,
+      "cycle": 128,
+      "rising_edge_ns": 1275,
+      "operation": {
+        "op": "write",
+        "data": 192
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 236
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 236
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 236
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 236
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-013.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 152
+        },
+        {
+          "op": "write",
+          "data": 192
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 177
+        },
+        {
+          "op": "write",
+          "data": 231
+        },
+        {
+          "op": "write",
+          "data": 101
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 153
+        },
+        {
+          "op": "read_write",
+          "data": 177
+        },
+        {
+          "op": "write",
+          "data": 142
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 194
+        },
+        {
+          "op": "write",
+          "data": 226
+        },
+        {
+          "op": "read_write",
+          "data": 183
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    },
+    {
+      "sequence": "case-015",
+      "seed": 9990810245557008703,
+      "operation_index": 13,
+      "cycle": 160,
+      "rising_edge_ns": 1595,
+      "operation": {
+        "op": "write",
+        "data": 17
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 30
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 30
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 30
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 30
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-015.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 1
+        },
+        {
+          "op": "write",
+          "data": 44
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 22
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 11
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 248
+        },
+        {
+          "op": "write",
+          "data": 5
+        }
+      ]
+    },
+    {
+      "sequence": "case-018",
+      "seed": 9085347309178318405,
+      "operation_index": 11,
+      "cycle": 207,
+      "rising_edge_ns": 2065,
+      "operation": {
+        "op": "write",
+        "data": 250
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 182
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 182
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 182
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 182
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-018.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 232
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 14
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 235
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 70
+        },
+        {
+          "op": "write",
+          "data": 182
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 19
+        },
+        {
+          "op": "write",
+          "data": 250
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 160
+        }
+      ]
+    },
+    {
+      "sequence": "case-019",
+      "seed": 3153325504279157526,
+      "operation_index": 2,
+      "cycle": 211,
+      "rising_edge_ns": 2105,
+      "operation": {
+        "op": "write",
+        "data": 42
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 122
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 122
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 122
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 122
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-019.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "write",
+          "data": 219
+        },
+        {
+          "op": "write",
+          "data": 42
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 183
+        },
+        {
+          "op": "write",
+          "data": 176
+        },
+        {
+          "op": "read_write",
+          "data": 242
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 16
+        },
+        {
+          "op": "write",
+          "data": 74
+        },
+        {
+          "op": "read_write",
+          "data": 56
+        },
+        {
+          "op": "write",
+          "data": 225
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    },
+    {
+      "sequence": "case-021",
+      "seed": 18166539273935230606,
+      "operation_index": 4,
+      "cycle": 234,
+      "rising_edge_ns": 2335,
+      "operation": {
+        "op": "write",
+        "data": 47
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 255
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 255
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 255
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 255
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-021.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 117
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "write",
+          "data": 47
+        },
+        {
+          "op": "write",
+          "data": 92
+        },
+        {
+          "op": "write",
+          "data": 1
+        },
+        {
+          "op": "read_write",
+          "data": 108
+        },
+        {
+          "op": "write",
+          "data": 64
+        },
+        {
+          "op": "write",
+          "data": 216
+        },
+        {
+          "op": "write",
+          "data": 111
+        },
+        {
+          "op": "write",
+          "data": 83
+        },
+        {
+          "op": "write",
+          "data": 249
+        },
+        {
+          "op": "write",
+          "data": 119
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 8
+        }
+      ]
+    },
+    {
+      "sequence": "case-022",
+      "seed": 975835189277748784,
+      "operation_index": 5,
+      "cycle": 241,
+      "rising_edge_ns": 2405,
+      "operation": {
+        "op": "write",
+        "data": 94
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 5
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 5
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 5
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 5
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-022.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 40
+        },
+        {
+          "op": "read_write",
+          "data": 71
+        },
+        {
+          "op": "write",
+          "data": 5
+        },
+        {
+          "op": "read_write",
+          "data": 117
+        },
+        {
+          "op": "write",
+          "data": 94
+        },
+        {
+          "op": "write",
+          "data": 194
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 101
+        },
+        {
+          "op": "read_write",
+          "data": 47
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 135
+        },
+        {
+          "op": "write",
+          "data": 176
+        },
+        {
+          "op": "write",
+          "data": 37
+        }
+      ]
+    },
+    {
+      "sequence": "case-023",
+      "seed": 15578526734664282700,
+      "operation_index": 8,
+      "cycle": 251,
+      "rising_edge_ns": 2505,
+      "operation": {
+        "op": "write",
+        "data": 40
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 6
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 6
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 6
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 6
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-023.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 149
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 33
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 6
+        },
+        {
+          "op": "write",
+          "data": 50
+        },
+        {
+          "op": "write",
+          "data": 40
+        },
+        {
+          "op": "write",
+          "data": 92
+        },
+        {
+          "op": "read_write",
+          "data": 205
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 93
+        },
+        {
+          "op": "write",
+          "data": 26
+        },
+        {
+          "op": "write",
+          "data": 252
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    },
+    {
+      "sequence": "case-026",
+      "seed": 13176848926074912994,
+      "operation_index": 15,
+      "cycle": 302,
+      "rising_edge_ns": 3015,
+      "operation": {
+        "op": "write",
+        "data": 254
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 114
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 114
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 114
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 114
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-026.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 129
+        },
+        {
+          "op": "read_write",
+          "data": 149
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 16
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 199
+        },
+        {
+          "op": "write",
+          "data": 110
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 173
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 55
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 114
+        },
+        {
+          "op": "write",
+          "data": 161
+        },
+        {
+          "op": "write",
+          "data": 254
+        }
+      ]
+    },
+    {
+      "sequence": "case-027",
+      "seed": 14708966632399252294,
+      "operation_index": 4,
+      "cycle": 308,
+      "rising_edge_ns": 3075,
+      "operation": {
+        "op": "write",
+        "data": 141
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 197
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 197
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 197
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 197
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-027.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 9
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 197
+        },
+        {
+          "op": "write",
+          "data": 124
+        },
+        {
+          "op": "write",
+          "data": 141
+        },
+        {
+          "op": "write",
+          "data": 123
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 46
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 73
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-030",
+      "seed": 16213491405770735513,
+      "operation_index": 2,
+      "cycle": 346,
+      "rising_edge_ns": 3455,
+      "operation": {
+        "op": "write",
+        "data": 188
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 78
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 78
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 78
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 78
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-030.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 78
+        },
+        {
+          "op": "write",
+          "data": 167
+        },
+        {
+          "op": "write",
+          "data": 188
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 24
+        },
+        {
+          "op": "read_write",
+          "data": 131
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 10
+        },
+        {
+          "op": "write",
+          "data": 217
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 220
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-031",
+      "seed": 12535276995434295042,
+      "operation_index": 12,
+      "cycle": 360,
+      "rising_edge_ns": 3595,
+      "operation": {
+        "op": "write",
+        "data": 97
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 18
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 18
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 18
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 18
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-031.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 6
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 221
+        },
+        {
+          "op": "write",
+          "data": 64
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 1
+        },
+        {
+          "op": "read_write",
+          "data": 118
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 18
+        },
+        {
+          "op": "write",
+          "data": 88
+        },
+        {
+          "op": "write",
+          "data": 97
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 219
+        },
+        {
+          "op": "write",
+          "data": 242
+        }
+      ]
+    },
+    {
+      "sequence": "case-033",
+      "seed": 5284568410435743603,
+      "operation_index": 5,
+      "cycle": 384,
+      "rising_edge_ns": 3835,
+      "operation": {
+        "op": "write",
+        "data": 111
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 125
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 125
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 125
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 125
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-033.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 211
+        },
+        {
+          "op": "read_write",
+          "data": 125
+        },
+        {
+          "op": "write",
+          "data": 201
+        },
+        {
+          "op": "write",
+          "data": 111
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 78
+        },
+        {
+          "op": "write",
+          "data": 150
+        },
+        {
+          "op": "read_write",
+          "data": 179
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 229
+        },
+        {
+          "op": "write",
+          "data": 155
+        },
+        {
+          "op": "write",
+          "data": 117
+        },
+        {
+          "op": "read_write",
+          "data": 166
+        }
+      ]
+    },
+    {
+      "sequence": "case-035",
+      "seed": 177112631535351937,
+      "operation_index": 7,
+      "cycle": 410,
+      "rising_edge_ns": 4095,
+      "operation": {
+        "op": "write",
+        "data": 31
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 100
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 100
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 100
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 100
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-035.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 91
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 100
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 31
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 162
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 225
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 249
+        },
+        {
+          "op": "reset"
+        }
+      ]
+    },
+    {
+      "sequence": "case-036",
+      "seed": 10265448350420785978,
+      "operation_index": 5,
+      "cycle": 417,
+      "rising_edge_ns": 4165,
+      "operation": {
+        "op": "write",
+        "data": 175
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 191
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 191
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 191
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 191
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-036.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 86
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 191
+        },
+        {
+          "op": "write",
+          "data": 80
+        },
+        {
+          "op": "write",
+          "data": 175
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 185
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 128
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 90
+        },
+        {
+          "op": "read_write",
+          "data": 229
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-037",
+      "seed": 1599597725844169077,
+      "operation_index": 5,
+      "cycle": 424,
+      "rising_edge_ns": 4235,
+      "operation": {
+        "op": "write",
+        "data": 77
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 28
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 28
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 28
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 28
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-037.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 94
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 28
+        },
+        {
+          "op": "write",
+          "data": 88
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "write",
+          "data": 4
+        },
+        {
+          "op": "write",
+          "data": 228
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 192
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 192
+        },
+        {
+          "op": "write",
+          "data": 200
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 57
+        }
+      ]
+    },
+    {
+      "sequence": "case-038",
+      "seed": 3910133281717932244,
+      "operation_index": 8,
+      "cycle": 434,
+      "rising_edge_ns": 4335,
+      "operation": {
+        "op": "write",
+        "data": 154
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 227
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 227
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 227
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 227
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-038.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 1
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 65
+        },
+        {
+          "op": "read_write",
+          "data": 181
+        },
+        {
+          "op": "write",
+          "data": 227
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 248
+        },
+        {
+          "op": "write",
+          "data": 154
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 110
+        },
+        {
+          "op": "write",
+          "data": 217
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-039",
+      "seed": 5312486020739106988,
+      "operation_index": 13,
+      "cycle": 449,
+      "rising_edge_ns": 4485,
+      "operation": {
+        "op": "write",
+        "data": 171
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 223
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 223
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 223
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 223
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-039.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 237
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 98
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 246
+        },
+        {
+          "op": "read_write",
+          "data": 228
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 120
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 223
+        },
+        {
+          "op": "write",
+          "data": 101
+        },
+        {
+          "op": "write",
+          "data": 171
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 209
+        }
+      ]
+    },
+    {
+      "sequence": "case-040",
+      "seed": 1107121868322984159,
+      "operation_index": 6,
+      "cycle": 457,
+      "rising_edge_ns": 4565,
+      "operation": {
+        "op": "write",
+        "data": 45
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 231
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 231
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 231
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 231
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-040.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 223
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 248
+        },
+        {
+          "op": "write",
+          "data": 231
+        },
+        {
+          "op": "read_write",
+          "data": 200
+        },
+        {
+          "op": "write",
+          "data": 45
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 208
+        },
+        {
+          "op": "write",
+          "data": 204
+        },
+        {
+          "op": "write",
+          "data": 94
+        },
+        {
+          "op": "read_write",
+          "data": 209
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 21
+        }
+      ]
+    },
+    {
+      "sequence": "case-041",
+      "seed": 12143646785399711842,
+      "operation_index": 14,
+      "cycle": 473,
+      "rising_edge_ns": 4725,
+      "operation": {
+        "op": "write",
+        "data": 88
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 96
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 96
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 96
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 96
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-041.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 133
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 69
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 10
+        },
+        {
+          "op": "write",
+          "data": 9
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 96
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        },
+        {
+          "op": "read_write",
+          "data": 96
+        },
+        {
+          "op": "write",
+          "data": 181
+        },
+        {
+          "op": "write",
+          "data": 88
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-042",
+      "seed": 692858252832963753,
+      "operation_index": 13,
+      "cycle": 488,
+      "rising_edge_ns": 4875,
+      "operation": {
+        "op": "write",
+        "data": 63
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 23
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 23
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 23
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 23
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-042.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 91
+        },
+        {
+          "op": "read_write",
+          "data": 120
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 36
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 234
+        },
+        {
+          "op": "read_write",
+          "data": 220
+        },
+        {
+          "op": "read_write",
+          "data": 178
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 126
+        },
+        {
+          "op": "write",
+          "data": 63
+        },
+        {
+          "op": "read_write",
+          "data": 92
+        },
+        {
+          "op": "write",
+          "data": 67
+        }
+      ]
+    },
+    {
+      "sequence": "case-043",
+      "seed": 13552958694845482062,
+      "operation_index": 10,
+      "cycle": 500,
+      "rising_edge_ns": 4995,
+      "operation": {
+        "op": "write",
+        "data": 96
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 233
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 233
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 233
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 233
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-043.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 20
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 9
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 233
+        },
+        {
+          "op": "write",
+          "data": 227
+        },
+        {
+          "op": "write",
+          "data": 96
+        },
+        {
+          "op": "write",
+          "data": 212
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 179
+        },
+        {
+          "op": "read_write",
+          "data": 153
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-044",
+      "seed": 8380492543848320570,
+      "operation_index": 12,
+      "cycle": 514,
+      "rising_edge_ns": 5135,
+      "operation": {
+        "op": "write",
+        "data": 50
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 204
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 204
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 204
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 204
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-044.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 140
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read_write",
+          "data": 136
+        },
+        {
+          "op": "write",
+          "data": 50
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 39
+        },
+        {
+          "op": "read_write",
+          "data": 131
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 204
+        },
+        {
+          "op": "write",
+          "data": 28
+        },
+        {
+          "op": "write",
+          "data": 50
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 162
+        },
+        {
+          "op": "write",
+          "data": 100
+        }
+      ]
+    },
+    {
+      "sequence": "case-048",
+      "seed": 18146420015340969832,
+      "operation_index": 2,
+      "cycle": 569,
+      "rising_edge_ns": 5685,
+      "operation": {
+        "op": "write",
+        "data": 58
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 227
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 227
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 227
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 227
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-048.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 227
+        },
+        {
+          "op": "write",
+          "data": 118
+        },
+        {
+          "op": "write",
+          "data": 58
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 252
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 146
+        },
+        {
+          "op": "write",
+          "data": 187
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 137
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 0
+        }
+      ]
+    },
+    {
+      "sequence": "case-050",
+      "seed": 5559709417942057464,
+      "operation_index": 2,
+      "cycle": 590,
+      "rising_edge_ns": 5895,
+      "operation": {
+        "op": "write",
+        "data": 210
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 109
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 109
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 109
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 109
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-050.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 109
+        },
+        {
+          "op": "write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 210
+        },
+        {
+          "op": "write",
+          "data": 1
+        },
+        {
+          "op": "write",
+          "data": 4
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 1
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 52
+        },
+        {
+          "op": "read_write",
+          "data": 72
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 91
+        },
+        {
+          "op": "read_write",
+          "data": 226
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 67
+        },
+        {
+          "op": "write",
+          "data": 15
+        }
+      ]
+    },
+    {
+      "sequence": "case-051",
+      "seed": 10894425526913028710,
+      "operation_index": 3,
+      "cycle": 595,
+      "rising_edge_ns": 5945,
+      "operation": {
+        "op": "write",
+        "data": 172
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 55
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 55
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 55
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 55
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-051.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 198
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "read_write",
+          "data": 73
+        },
+        {
+          "op": "write",
+          "data": 172
+        },
+        {
+          "op": "write",
+          "data": 205
+        },
+        {
+          "op": "write",
+          "data": 137
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 116
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 111
+        },
+        {
+          "op": "write",
+          "data": 247
+        },
+        {
+          "op": "read_write",
+          "data": 112
+        },
+        {
+          "op": "write",
+          "data": 189
+        },
+        {
+          "op": "read_write",
+          "data": 110
+        },
+        {
+          "op": "write",
+          "data": 88
+        },
+        {
+          "op": "write",
+          "data": 110
+        }
+      ]
+    },
+    {
+      "sequence": "case-052",
+      "seed": 16681229567232364670,
+      "operation_index": 3,
+      "cycle": 600,
+      "rising_edge_ns": 5995,
+      "operation": {
+        "op": "write",
+        "data": 183
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 225
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 225
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 225
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 225
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-052.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 185
+        },
+        {
+          "op": "write",
+          "data": 225
+        },
+        {
+          "op": "read_write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 183
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 132
+        },
+        {
+          "op": "write",
+          "data": 252
+        },
+        {
+          "op": "write",
+          "data": 191
+        },
+        {
+          "op": "read_write",
+          "data": 28
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 240
+        },
+        {
+          "op": "write",
+          "data": 124
+        },
+        {
+          "op": "write",
+          "data": 45
+        },
+        {
+          "op": "write",
+          "data": 118
+        },
+        {
+          "op": "write",
+          "data": 244
+        },
+        {
+          "op": "write",
+          "data": 135
+        }
+      ]
+    },
+    {
+      "sequence": "case-053",
+      "seed": 3975775722626559737,
+      "operation_index": 3,
+      "cycle": 605,
+      "rising_edge_ns": 6045,
+      "operation": {
+        "op": "write",
+        "data": 225
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 64
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 64
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 64
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 64
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-053.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 240
+        },
+        {
+          "op": "write",
+          "data": 64
+        },
+        {
+          "op": "read_write",
+          "data": 102
+        },
+        {
+          "op": "write",
+          "data": 225
+        },
+        {
+          "op": "read_write",
+          "data": 66
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 63
+        },
+        {
+          "op": "write",
+          "data": 193
+        },
+        {
+          "op": "write",
+          "data": 200
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 14
+        },
+        {
+          "op": "write",
+          "data": 242
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-054",
+      "seed": 13225782562418025652,
+      "operation_index": 2,
+      "cycle": 609,
+      "rising_edge_ns": 6085,
+      "operation": {
+        "op": "write",
+        "data": 127
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 112
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 112
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 112
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 112
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-054.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 112
+        },
+        {
+          "op": "write",
+          "data": 32
+        },
+        {
+          "op": "write",
+          "data": 127
+        },
+        {
+          "op": "write",
+          "data": 29
+        },
+        {
+          "op": "write",
+          "data": 234
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 65
+        },
+        {
+          "op": "write",
+          "data": 187
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 83
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "write",
+          "data": 83
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 101
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-055",
+      "seed": 15593490443335211336,
+      "operation_index": 11,
+      "cycle": 622,
+      "rising_edge_ns": 6215,
+      "operation": {
+        "op": "write",
+        "data": 220
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 45
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 45
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 45
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 45
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-055.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 239
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 244
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 71
+        },
+        {
+          "op": "write",
+          "data": 21
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 45
+        },
+        {
+          "op": "write",
+          "data": 108
+        },
+        {
+          "op": "write",
+          "data": 220
+        },
+        {
+          "op": "write",
+          "data": 159
+        },
+        {
+          "op": "write",
+          "data": 223
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 168
+        }
+      ]
+    },
+    {
+      "sequence": "case-056",
+      "seed": 9416754696809435529,
+      "operation_index": 2,
+      "cycle": 626,
+      "rising_edge_ns": 6255,
+      "operation": {
+        "op": "write",
+        "data": 239
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 216
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 216
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 216
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 216
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-056.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 216
+        },
+        {
+          "op": "write",
+          "data": 244
+        },
+        {
+          "op": "write",
+          "data": 239
+        },
+        {
+          "op": "read_write",
+          "data": 208
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 180
+        },
+        {
+          "op": "write",
+          "data": 148
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 63
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 202
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 82
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 228
+        }
+      ]
+    },
+    {
+      "sequence": "case-057",
+      "seed": 12376866450224207747,
+      "operation_index": 7,
+      "cycle": 635,
+      "rising_edge_ns": 6345,
+      "operation": {
+        "op": "write",
+        "data": 75
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 3
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 3
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 3
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 3
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-057.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 62
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 183
+        },
+        {
+          "op": "write",
+          "data": 3
+        },
+        {
+          "op": "read_write",
+          "data": 248
+        },
+        {
+          "op": "write",
+          "data": 75
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 109
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-058",
+      "seed": 866779059212505174,
+      "operation_index": 8,
+      "cycle": 645,
+      "rising_edge_ns": 6445,
+      "operation": {
+        "op": "write",
+        "data": 122
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 188
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 188
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 188
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 188
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-058.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 174
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 111
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 188
+        },
+        {
+          "op": "write",
+          "data": 187
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "write",
+          "data": 153
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 222
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 124
+        },
+        {
+          "op": "write",
+          "data": 40
+        },
+        {
+          "op": "read"
+        }
+      ]
+    },
+    {
+      "sequence": "case-060",
+      "seed": 8742328298049186555,
+      "operation_index": 4,
+      "cycle": 668,
+      "rising_edge_ns": 6675,
+      "operation": {
+        "op": "write",
+        "data": 243
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 226
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 226
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 226
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 226
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-060.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 215
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 226
+        },
+        {
+          "op": "write",
+          "data": 230
+        },
+        {
+          "op": "write",
+          "data": 243
+        },
+        {
+          "op": "write",
+          "data": 10
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 97
+        },
+        {
+          "op": "write",
+          "data": 56
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 82
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 106
+        }
+      ]
+    },
+    {
+      "sequence": "case-061",
+      "seed": 7986959840791101386,
+      "operation_index": 3,
+      "cycle": 673,
+      "rising_edge_ns": 6725,
+      "operation": {
+        "op": "write",
+        "data": 19
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 174
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 174
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 174
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 174
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-061.json",
+      "test_sequence": [
+        {
+          "op": "read_write",
+          "data": 19
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        },
+        {
+          "op": "write",
+          "data": 24
+        },
+        {
+          "op": "write",
+          "data": 19
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 224
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 22
+        },
+        {
+          "op": "read_write",
+          "data": 4
+        },
+        {
+          "op": "write",
+          "data": 117
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 125
+        },
+        {
+          "op": "write",
+          "data": 31
+        }
+      ]
+    },
+    {
+      "sequence": "case-063",
+      "seed": 1638044582571399507,
+      "operation_index": 4,
+      "cycle": 696,
+      "rising_edge_ns": 6955,
+      "operation": {
+        "op": "write",
+        "data": 13
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 21
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 21
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 21
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 21
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-063.json",
+      "test_sequence": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 20
+        },
+        {
+          "op": "write",
+          "data": 21
+        },
+        {
+          "op": "read_write",
+          "data": 220
+        },
+        {
+          "op": "write",
+          "data": 13
+        },
+        {
+          "op": "read_write",
+          "data": 109
+        },
+        {
+          "op": "write",
+          "data": 68
+        },
+        {
+          "op": "write",
+          "data": 206
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 173
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 78
+        },
+        {
+          "op": "write",
+          "data": 214
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 186
+        }
+      ]
+    },
+    {
+      "sequence": "case-064",
+      "seed": 7033836072455001520,
+      "operation_index": 11,
+      "cycle": 709,
+      "rising_edge_ns": 7085,
+      "operation": {
+        "op": "write",
+        "data": 49
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 118
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 118
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 118
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 118
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-064.json",
+      "test_sequence": [
+        {
+          "op": "write",
+          "data": 78
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 247
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 233
+        },
+        {
+          "op": "read_write",
+          "data": 177
+        },
+        {
+          "op": "read_write",
+          "data": 4
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 118
+        },
+        {
+          "op": "write",
+          "data": 115
+        },
+        {
+          "op": "write",
+          "data": 49
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 84
+        },
+        {
+          "op": "write",
+          "data": 49
+        }
+      ]
+    }
+  ],
+  "simulation_time_ns": 7090,
+  "trial": {
+    "method": "random",
+    "first_hits": {
+      "empty_to_nonempty": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "nonempty_to_empty": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "read_accepted": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "read_while_empty": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "simultaneous_both_accepted": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "simultaneous_while_empty": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "write_accepted": {
+        "test": 1,
+        "sequence": "case-001",
+        "elapsed_seconds": 0.0011221669847145677
+      },
+      "reset_while_empty": {
+        "test": 2,
+        "sequence": "case-002",
+        "elapsed_seconds": 0.0018784169806167483
+      },
+      "reset_with_data": {
+        "test": 5,
+        "sequence": "case-005",
+        "elapsed_seconds": 0.00365279198740609
+      },
+      "write_burst_then_read_burst": {
+        "test": 6,
+        "sequence": "case-006",
+        "elapsed_seconds": 0.004436999995959923
+      }
+    },
+    "first_failure": {
+      "test": 1,
+      "sequence": "case-001",
+      "elapsed_seconds": 0.0011221669847145677
+    },
+    "retained_seeds": 0,
+    "trial_seconds": 0.03852362500037998
+  }
+}

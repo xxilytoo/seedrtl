@@ -1,0 +1,13 @@
+Generate one test for a four-entry, eight-bit synchronous FIFO.
+The test starts empty. Each object drives one rising clock edge.
+Use {"op":"write","data":17} to write, {"op":"read"} to read,
+{"op":"read_write","data":17} to request both on one edge, and {"op":"reset"} to clear the FIFO.
+Data is an integer 0 to 255. Reads at empty and writes at full are ignored. If both enables
+are asserted while full, only the read succeeds. While empty, only the write succeeds.
+At intermediate occupancy both succeed.
+Target these two coverage bins, which have not been exercised in this test:
+- simultaneous_while_full: fill all four entries, then request read_write on the next edge.
+- write_burst_then_read_burst: include two consecutive admitted standalone writes
+  immediately followed by two consecutive admitted standalone reads.
+Use at least two distinct data values. Return only a JSON object with one key, "operations",
+whose value is a list of 8 to 16 operation objects. No markdown or explanations.

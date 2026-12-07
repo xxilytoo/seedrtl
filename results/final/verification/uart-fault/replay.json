@@ -1,0 +1,169 @@
+[
+  {
+    "operations": [
+      {
+        "op": "byte",
+        "data": 85
+      },
+      {
+        "op": "byte",
+        "data": 170
+      },
+      {
+        "op": "byte",
+        "data": 85
+      }
+    ],
+    "bins": [
+      "alternating_bit_burst",
+      "consecutive_frames",
+      "receive"
+    ],
+    "failure": null
+  },
+  {
+    "operations": [
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 83
+      },
+      {
+        "op": "bad_stop",
+        "data": 21
+      },
+      {
+        "op": "byte",
+        "data": 90
+      },
+      {
+        "op": "ready"
+      }
+    ],
+    "bins": [],
+    "failure": {
+      "operation_index": 2,
+      "cycle": 182,
+      "expected": {
+        "received": [],
+        "errors": [
+          "frame"
+        ],
+        "pending": 83
+      },
+      "actual": {
+        "received": [],
+        "errors": [],
+        "pending": 83,
+        "busy_seen": true
+      }
+    }
+  },
+  {
+    "operations": [
+      {
+        "op": "bad_stop",
+        "data": 79
+      },
+      {
+        "op": "abort",
+        "data": 173
+      },
+      {
+        "op": "byte",
+        "data": 0
+      },
+      {
+        "op": "byte",
+        "data": 255
+      }
+    ],
+    "bins": [],
+    "failure": {
+      "operation_index": 0,
+      "cycle": 94,
+      "expected": {
+        "received": [],
+        "errors": [
+          "frame"
+        ],
+        "pending": null
+      },
+      "actual": {
+        "received": [],
+        "errors": [],
+        "pending": null,
+        "busy_seen": true
+      }
+    }
+  },
+  {
+    "operations": [
+      {
+        "op": "abort",
+        "data": 0
+      },
+      {
+        "op": "bad_stop",
+        "data": 0
+      },
+      {
+        "op": "byte",
+        "data": 165
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "byte",
+        "data": 53
+      }
+    ],
+    "bins": [
+      "abort_busy"
+    ],
+    "failure": {
+      "operation_index": 1,
+      "cycle": 138,
+      "expected": {
+        "received": [],
+        "errors": [
+          "frame"
+        ],
+        "pending": null
+      },
+      "actual": {
+        "received": [],
+        "errors": [],
+        "pending": null,
+        "busy_seen": true
+      }
+    }
+  },
+  {
+    "operations": [
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 3
+      },
+      {
+        "op": "byte",
+        "data": 4
+      },
+      {
+        "op": "ready"
+      }
+    ],
+    "bins": [
+      "overrun",
+      "overrun_then_ready",
+      "stall_then_ready"
+    ],
+    "failure": null
+  }
+]

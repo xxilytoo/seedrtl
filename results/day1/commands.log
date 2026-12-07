@@ -1,0 +1,179 @@
+SeedRTL Day 1 verification (run from the repository root)
+$ export PATH="../../work/seedrtl-tools/icarus-verilog/13.0/bin:$PATH"
+
+$ .venv/bin/python --version
+Python 3.12.10
+exit 0
+
+$ git --version
+git version 2.51.0
+exit 0
+
+$ .venv/bin/python -m pip --disable-pip-version-check check
+WARNING: The directory '/Users/schin/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+No broken requirements found.
+exit 0
+
+$ iverilog -V
+Icarus Verilog version 13.0 (stable) (v13_0)
+
+Copyright (c) 2000-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Icarus Verilog Preprocessor version 13.0 (stable) (v13_0)
+
+Copyright (c) 1999-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Icarus Verilog Parser/Elaborator version 13.0 (stable) (v13_0)
+
+Copyright (c) 1998-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+ FLAGS DLL vvp.tgt
+vvp.tgt: Icarus Verilog VVP Code Generator 13.0 (stable) (v13_0)
+
+Copyright (c) 2001-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+exit 0
+
+$ vvp -V
+Icarus Verilog runtime version 13.0 (stable) (v13_0)
+
+Copyright (c) 2001-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+exit 0
+
+$ .venv/bin/python -m pytest -q tests
+......................                                                   [100%]
+22 passed in 0.01s
+exit 0
+
+$ .venv/bin/python -m experiments.run_fifo replay tests/sequences/basic.json --out results/day1/basic
+PASS reference: 1 sequence(s), 4/4 operations, 5/14 bins, 50 ns simulated, 0.151 s elapsed, 0 checker failure(s)
+Results in results/day1/basic
+exit 0
+
+$ .venv/bin/python -m experiments.run_fifo replay tests/sequences/boundaries.json --out results/day1/boundary-reference
+PASS reference: 1 sequence(s), 15/15 operations, 10/14 bins, 160 ns simulated, 0.131 s elapsed, 0 checker failure(s)
+Results in results/day1/boundary-reference
+exit 0
+
+$ .venv/bin/python -m experiments.run_fifo replay tests/sequences/basic.json tests/sequences/boundaries.json tests/sequences/reset.json tests/sequences/mixed.json --out results/day1/directed
+PASS reference: 4 sequence(s), 33/33 operations, 14/14 bins, 370 ns simulated, 0.133 s elapsed, 0 checker failure(s)
+Results in results/day1/directed
+exit 0
+
+$ .venv/bin/python -m experiments.run_fifo random --seed 689 --count 12 --length 48 --out results/day1/random
+PASS reference: 12 sequence(s), 576/576 operations, 14/14 bins, 5880 ns simulated, 0.154 s elapsed, 0 checker failure(s)
+Results in results/day1/random
+exit 0
+
+$ .venv/bin/python -m experiments.run_fifo random --seed 689 --count 12 --length 48 --out results/day1/random-repeat
+PASS reference: 12 sequence(s), 576/576 operations, 14/14 bins, 5880 ns simulated, 0.161 s elapsed, 0 checker failure(s)
+Results in results/day1/random-repeat
+exit 0
+
+$ .venv/bin/python -m experiments.run_fifo replay tests/sequences/boundaries.json --variant early_full --out results/day1/fault
+FAIL early_full: 1 sequence(s), 4/15 operations, 3/14 bins, 50 ns simulated, 0.138 s elapsed, 1 checker failure(s)
+  boundaries index 3 cycle 5: after_edge o_full expected 0, actual 1. Replay results/day1/fault/failure-001.json
+Results in results/day1/fault
+exit 1
+
+$ .venv/bin/python -m experiments.run_fifo replay results/day1/fault/failure-001.json --variant early_full --out results/day1/fault-replay
+FAIL early_full: 1 sequence(s), 4/15 operations, 3/14 bins, 50 ns simulated, 0.131 s elapsed, 1 checker failure(s)
+  boundaries index 3 cycle 5: after_edge o_full expected 0, actual 1. Replay results/day1/fault-replay/failure-001.json
+Results in results/day1/fault-replay
+exit 1
+
+$ cmp results/day1/boundary-reference/inputs.json results/day1/fault/inputs.json
+exit 0
+
+$ cmp results/day1/fault/inputs.json results/day1/fault-replay/inputs.json
+exit 0
+
+$ cmp results/day1/fault/trace.jsonl results/day1/fault-replay/trace.jsonl
+exit 0
+
+$ cmp results/day1/random/inputs.json results/day1/random-repeat/inputs.json
+exit 0
+
+$ cmp results/day1/random/coverage.json results/day1/random-repeat/coverage.json
+exit 0
+
+$ cmp results/day1/random/trace.jsonl results/day1/random-repeat/trace.jsonl
+exit 0
+
+$ cmp ../../work/wb2axip-upstream/rtl/sfifo.v rtl/reference/sfifo.v
+exit 0
+
+$ shasum -a 256 rtl/reference/sfifo.v
+76a653781f1ecca1c1da92c4e5105ecd5d0f832b13cbfd31300ec88d9947e0c1  rtl/reference/sfifo.v
+exit 0

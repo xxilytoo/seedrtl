@@ -1,0 +1,12 @@
+reference seed 689 random: 14/14 bins, 0 checker failures, 0 retained
+reference seed 689 guided: 14/14 bins, 0 checker failures, 3 retained
+reference seed 690 guided: 14/14 bins, 0 checker failures, 5 retained
+reference seed 690 random: 14/14 bins, 0 checker failures, 0 retained
+reference seed 691 random: 14/14 bins, 0 checker failures, 0 retained
+reference seed 691 guided: 14/14 bins, 0 checker failures, 4 retained
+early_full seed 689 random: 10/14 bins, 48 checker failures, 0 retained
+early_full seed 689 guided: 10/14 bins, 11 checker failures, 3 retained
+early_full seed 690 guided: 10/14 bins, 15 checker failures, 3 retained
+early_full seed 690 random: 10/14 bins, 46 checker failures, 0 retained
+early_full seed 691 random: 10/14 bins, 50 checker failures, 0 retained
+early_full seed 691 guided: 10/14 bins, 15 checker failures, 2 retained

@@ -1,0 +1,8 @@
+{
+  "method": "guided",
+  "seed": 691,
+  "count": 64,
+  "warmup": 12,
+  "length": 16,
+  "max_length": 24
+}

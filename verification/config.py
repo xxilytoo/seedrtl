@@ -1,0 +1,15 @@
+"""The Day 1 sfifo configuration."""
+
+DATA_WIDTH = 8
+LOG_DEPTH = 2
+DEPTH = 1 << LOG_DEPTH
+MAX_DATA = (1 << DATA_WIDTH) - 1
+CLOCK_PERIOD_NS = 10
+
+RTL_PARAMETERS = {
+    "BW": DATA_WIDTH,
+    "LGFLEN": LOG_DEPTH,
+    "OPT_ASYNC_READ": 1,
+    "OPT_WRITE_ON_FULL": 0,
+    "OPT_READ_ON_EMPTY": 0,
+}

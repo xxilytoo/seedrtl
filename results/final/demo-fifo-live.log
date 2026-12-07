@@ -1,0 +1,15 @@
+random · 16 validated operations
+  read → read_write(203) → write(225) → read → reset → reset → read → write(141) → read_write(26) → write(144) → write(135) → read → write(0) → write(196) → read_write(1) → reset
+  RTL and independent checker PASS · 13 bins
+  empty_to_nonempty, full_reached, full_to_not_full, nonempty_to_empty, read_accepted, read_while_empty, reset_while_empty, reset_with_data, simultaneous_both_accepted, simultaneous_while_empty, simultaneous_while_full, write_accepted, write_while_full
+Guided mutation · insert applied to the retained random input
+guided · 17 validated operations
+  read → read_write(203) → write(225) → read → reset → reset → read → write(141) → read_write(26) → write(144) → write(135) → read → read → write(0) → write(196) → read_write(1) → reset
+  RTL and independent checker PASS · 10 bins
+  empty_to_nonempty, nonempty_to_empty, read_accepted, read_while_empty, reset_while_empty, reset_with_data, simultaneous_both_accepted, simultaneous_while_empty, write_accepted, write_burst_then_read_burst
+Live model call · 5.190 s
+llm · 24 validated operations
+  reset → write(0) → write(1) → write(2) → write(3) → write(4) → write(5) → write(6) → write(7) → write(8) → read_write(0) → read_write(1) → read_write(2) → read_write(3) → read_write(4) → read_write(5) → read_write(6) → read_write(7) → read_write(8) → reset → read_write(0) → read_write(1) → read_write(2) → read_write(3)
+  RTL and independent checker PASS · 14 bins
+  empty_to_nonempty, full_reached, full_to_not_full, nonempty_to_empty, read_accepted, read_while_empty, reset_while_empty, reset_with_data, simultaneous_both_accepted, simultaneous_while_empty, simultaneous_while_full, six_exchanges, write_accepted, write_while_full
+LLM seed bins absent from these two comparison cases · six_exchanges

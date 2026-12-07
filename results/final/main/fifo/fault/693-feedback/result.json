@@ -1,0 +1,385 @@
+{
+  "elapsed_seconds": 9.004221666022204,
+  "tests": 1,
+  "over_budget_tests": 0,
+  "bins": [
+    "empty_to_nonempty",
+    "write_accepted"
+  ],
+  "coverage_total": 19,
+  "first_hits": {
+    "empty_to_nonempty": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 143
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 56
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 3
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 223
+        },
+        {
+          "op": "read_write",
+          "data": 230
+        },
+        {
+          "op": "write",
+          "data": 13
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "write",
+          "data": 141
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "read_write",
+          "data": 127
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "failure": {
+        "operation_index": 2,
+        "errors": [
+          {
+            "stage": "after_edge",
+            "port": "o_full",
+            "expected": 0,
+            "actual": 1
+          }
+        ],
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 143
+        }
+      },
+      "seconds": 9.003982708003605,
+      "coverage_after": 2
+    },
+    "write_accepted": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 143
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 56
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 3
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 223
+        },
+        {
+          "op": "read_write",
+          "data": 230
+        },
+        {
+          "op": "write",
+          "data": 13
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "write",
+          "data": 141
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "read_write",
+          "data": 127
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "failure": {
+        "operation_index": 2,
+        "errors": [
+          {
+            "stage": "after_edge",
+            "port": "o_full",
+            "expected": 0,
+            "actual": 1
+          }
+        ],
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 143
+        }
+      },
+      "seconds": 9.003982708003605,
+      "coverage_after": 2
+    }
+  },
+  "first_failure": {
+    "test": 1,
+    "origin": "warmup",
+    "parent": null,
+    "mutation": null,
+    "operations": [
+      {
+        "op": "write",
+        "data": 143
+      },
+      {
+        "op": "write",
+        "data": 30
+      },
+      {
+        "op": "write",
+        "data": 56
+      },
+      {
+        "op": "read_write",
+        "data": 255
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "data": 3
+      },
+      {
+        "op": "write",
+        "data": 122
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "write",
+        "data": 223
+      },
+      {
+        "op": "read_write",
+        "data": 230
+      },
+      {
+        "op": "write",
+        "data": 13
+      },
+      {
+        "op": "write",
+        "data": 66
+      },
+      {
+        "op": "write",
+        "data": 102
+      },
+      {
+        "op": "write",
+        "data": 141
+      },
+      {
+        "op": "write",
+        "data": 55
+      },
+      {
+        "op": "read_write",
+        "data": 127
+      }
+    ],
+    "bins": [
+      "empty_to_nonempty",
+      "write_accepted"
+    ],
+    "failure": {
+      "operation_index": 2,
+      "errors": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "after_edge": {
+        "o_empty": 0,
+        "o_full": 1,
+        "o_fill": 3,
+        "o_data": 143
+      }
+    },
+    "seconds": 9.003982708003605,
+    "coverage_after": 2
+  },
+  "retained": 0,
+  "useful": [],
+  "model_calls": [
+    {
+      "prompt_version": "seedrtl-final-v1",
+      "targets": [
+        "full_reset_refill",
+        "blocked_write_drain",
+        "six_exchanges",
+        "fill_drain_refill"
+      ],
+      "request": {
+        "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Four-entry synchronous FIFO. Each object is one clock edge. Start empty.\nUse write with 8-bit data, read, read_write with data, or reset. On read_write at full only\nthe read succeeds; at empty only the write succeeds; otherwise both succeed. Separate reads\nor writes are ignored at their empty/full boundaries. Reset discards buffered data.\n\nTesting goals still of interest:\n- full_reset_refill: Fill to four, reset while full, then perform four consecutive standalone writes.\n- blocked_write_drain: Attempt a standalone write at full, then drain with four consecutive standalone reads.\n- six_exchanges: Perform six consecutive read_write operations, each accepting both requests.\n- fill_drain_refill: Starting empty, perform four standalone writes, four standalone reads, then four standalone writes.\n\nGenerate up to 2 distinct test sequences, around 8\u201314 operations each. Each test starts from reset. Combine goals when possible. Return only a JSON object {\"sequences\":[[{\"op\":\"...\"}]]}, with no additional fields or explanations."
+          }
+        ],
+        "seed": 693,
+        "temperature": 0.2,
+        "max_tokens": 630,
+        "stream": false,
+        "response_format": {
+          "type": "json_schema",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "sequences": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 2,
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "op": {
+                            "enum": [
+                              "read",
+                              "reset"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "op"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "op": {
+                            "enum": [
+                              "read_write",
+                              "write"
+                            ]
+                          },
+                          "data": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 255
+                          }
+                        },
+                        "required": [
+                          "op",
+                          "data"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 24
+                }
+              }
+            },
+            "required": [
+              "sequences"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "decisions": [],
+      "error": "timed out",
+      "total_seconds": 9.002673125010915,
+      "stage": "llm_initial",
+      "completed_seconds": 9.002691416011658
+    }
+  ],
+  "host_elapsed_seconds": 9.173155208991375
+}

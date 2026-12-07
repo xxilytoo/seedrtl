@@ -1,0 +1,86 @@
+{
+  "dut": "fifo",
+  "variant": "reference",
+  "sequences": [
+    [
+      {
+        "op": "reset"
+      },
+      {
+        "op": "write",
+        "data": 0
+      },
+      {
+        "op": "write",
+        "data": 1
+      },
+      {
+        "op": "write",
+        "data": 2
+      },
+      {
+        "op": "write",
+        "data": 3
+      },
+      {
+        "op": "write",
+        "data": 4
+      },
+      {
+        "op": "write",
+        "data": 5
+      },
+      {
+        "op": "write",
+        "data": 6
+      },
+      {
+        "op": "write",
+        "data": 7
+      },
+      {
+        "op": "write",
+        "data": 8
+      },
+      {
+        "op": "read_write",
+        "data": 0
+      },
+      {
+        "op": "read_write",
+        "data": 1
+      },
+      {
+        "op": "read_write",
+        "data": 2
+      },
+      {
+        "op": "read_write",
+        "data": 3
+      },
+      {
+        "op": "read_write",
+        "data": 4
+      },
+      {
+        "op": "read_write",
+        "data": 5
+      },
+      {
+        "op": "read_write",
+        "data": 6
+      },
+      {
+        "op": "read_write",
+        "data": 7
+      },
+      {
+        "op": "read_write",
+        "data": 8
+      },
+      {
+        "op": "reset"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "boundaries",
+      "seed": null,
+      "operations_requested": 15,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "read_while_empty",
+        "write_accepted"
+      ],
+      "status": "fail"
+    }
+  ],
+  "checker_failures": [
+    {
+      "sequence": "boundaries",
+      "seed": null,
+      "operation_index": 3,
+      "cycle": 5,
+      "rising_edge_ns": 45,
+      "operation": {
+        "op": "write",
+        "data": 30
+      },
+      "expected_read_data": null,
+      "expected_write_accepted": true,
+      "expected": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 10
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 3,
+          "o_data": 10
+        }
+      },
+      "actual": {
+        "before_edge": {
+          "o_empty": 0,
+          "o_full": 0,
+          "o_fill": 2,
+          "o_data": 10
+        },
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 10
+        }
+      },
+      "mismatches": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "replay_file": "failure-001.json",
+      "test_sequence": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 10
+        },
+        {
+          "op": "write",
+          "data": 20
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 40
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 99
+        },
+        {
+          "op": "write",
+          "data": 50
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 127
+        },
+        {
+          "op": "read"
+        }
+      ]
+    }
+  ],
+  "simulation_time_ns": 50
+}

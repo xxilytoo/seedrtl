@@ -1,0 +1,151 @@
+{
+  "sequences": [
+    [
+      {
+        "op": "write",
+        "data": 30
+      },
+      {
+        "op": "write",
+        "data": 31
+      },
+      {
+        "op": "write",
+        "data": 32
+      },
+      {
+        "op": "write",
+        "data": 33
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "write",
+        "data": 0
+      },
+      {
+        "op": "write",
+        "data": 255
+      },
+      {
+        "op": "write",
+        "data": 0
+      },
+      {
+        "op": "write",
+        "data": 255
+      }
+    ],
+    [
+      {
+        "op": "write",
+        "data": 30
+      },
+      {
+        "op": "write",
+        "data": 31
+      },
+      {
+        "op": "write",
+        "data": 32
+      },
+      {
+        "op": "write",
+        "data": 33
+      },
+      {
+        "op": "write",
+        "data": 42
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "read"
+      }
+    ],
+    [
+      {
+        "op": "write",
+        "data": 30
+      },
+      {
+        "op": "write",
+        "data": 31
+      },
+      {
+        "op": "write",
+        "data": 32
+      },
+      {
+        "op": "write",
+        "data": 33
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "data": 30
+      },
+      {
+        "op": "write",
+        "data": 31
+      },
+      {
+        "op": "write",
+        "data": 32
+      },
+      {
+        "op": "write",
+        "data": 33
+      }
+    ],
+    [
+      {
+        "op": "write",
+        "data": 2
+      },
+      {
+        "op": "read_write",
+        "data": 0
+      },
+      {
+        "op": "read_write",
+        "data": 1
+      },
+      {
+        "op": "read_write",
+        "data": 2
+      },
+      {
+        "op": "read_write",
+        "data": 3
+      },
+      {
+        "op": "read_write",
+        "data": 4
+      },
+      {
+        "op": "read_write",
+        "data": 5
+      }
+    ]
+  ]
+}

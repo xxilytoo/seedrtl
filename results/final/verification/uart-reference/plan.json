@@ -1,0 +1,95 @@
+{
+  "dut": "uart",
+  "variant": "reference",
+  "sequences": [
+    [
+      {
+        "op": "byte",
+        "data": 85
+      },
+      {
+        "op": "byte",
+        "data": 170
+      },
+      {
+        "op": "byte",
+        "data": 85
+      }
+    ],
+    [
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 83
+      },
+      {
+        "op": "bad_stop",
+        "data": 21
+      },
+      {
+        "op": "byte",
+        "data": 90
+      },
+      {
+        "op": "ready"
+      }
+    ],
+    [
+      {
+        "op": "bad_stop",
+        "data": 79
+      },
+      {
+        "op": "abort",
+        "data": 173
+      },
+      {
+        "op": "byte",
+        "data": 0
+      },
+      {
+        "op": "byte",
+        "data": 255
+      }
+    ],
+    [
+      {
+        "op": "abort",
+        "data": 0
+      },
+      {
+        "op": "bad_stop",
+        "data": 0
+      },
+      {
+        "op": "byte",
+        "data": 165
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "byte",
+        "data": 53
+      }
+    ],
+    [
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 3
+      },
+      {
+        "op": "byte",
+        "data": 4
+      },
+      {
+        "op": "ready"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "dut": "uart",
+  "variant": "reference",
+  "sequences": [
+    [
+      {
+        "op": "abort",
+        "data": 203
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 225
+      },
+      {
+        "op": "bad_stop",
+        "data": 141
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "bad_stop",
+        "data": 26
+      },
+      {
+        "op": "byte",
+        "data": 144
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "byte",
+        "data": 135
+      },
+      {
+        "op": "byte",
+        "data": 0
+      },
+      {
+        "op": "bad_stop",
+        "data": 196
+      },
+      {
+        "op": "byte",
+        "data": 1
+      },
+      {
+        "op": "byte",
+        "data": 239
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "reset"
+      }
+    ]
+  ]
+}

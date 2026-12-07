@@ -1,0 +1,892 @@
+{
+  "elapsed_seconds": 16.010699125006795,
+  "tests": 876,
+  "over_budget_tests": 1,
+  "bins": [
+    "abort_busy",
+    "bad_abort_consecutive",
+    "consecutive_frames",
+    "frame_error",
+    "overrun",
+    "overrun_then_ready",
+    "receive",
+    "recover_abort",
+    "recover_bad_stop",
+    "stall_bad_overrun_drain",
+    "stall_then_ready"
+  ],
+  "coverage_total": 12,
+  "first_hits": {
+    "abort_busy": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 143
+        },
+        {
+          "op": "byte",
+          "data": 30
+        },
+        {
+          "op": "byte",
+          "data": 56
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "abort",
+          "data": 255
+        },
+        {
+          "op": "byte",
+          "data": 3
+        },
+        {
+          "op": "byte",
+          "data": 122
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "byte",
+          "data": 223
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "byte",
+          "data": 230
+        },
+        {
+          "op": "byte",
+          "data": 13
+        },
+        {
+          "op": "byte",
+          "data": 66
+        },
+        {
+          "op": "byte",
+          "data": 102
+        },
+        {
+          "op": "byte",
+          "data": 141
+        },
+        {
+          "op": "stall"
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "overrun",
+        "receive"
+      ],
+      "failure": null,
+      "seconds": 0.019246417010435835,
+      "coverage_after": 4
+    },
+    "consecutive_frames": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 143
+        },
+        {
+          "op": "byte",
+          "data": 30
+        },
+        {
+          "op": "byte",
+          "data": 56
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "abort",
+          "data": 255
+        },
+        {
+          "op": "byte",
+          "data": 3
+        },
+        {
+          "op": "byte",
+          "data": 122
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "byte",
+          "data": 223
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "byte",
+          "data": 230
+        },
+        {
+          "op": "byte",
+          "data": 13
+        },
+        {
+          "op": "byte",
+          "data": 66
+        },
+        {
+          "op": "byte",
+          "data": 102
+        },
+        {
+          "op": "byte",
+          "data": 141
+        },
+        {
+          "op": "stall"
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "overrun",
+        "receive"
+      ],
+      "failure": null,
+      "seconds": 0.019246417010435835,
+      "coverage_after": 4
+    },
+    "overrun": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 143
+        },
+        {
+          "op": "byte",
+          "data": 30
+        },
+        {
+          "op": "byte",
+          "data": 56
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "abort",
+          "data": 255
+        },
+        {
+          "op": "byte",
+          "data": 3
+        },
+        {
+          "op": "byte",
+          "data": 122
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "byte",
+          "data": 223
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "byte",
+          "data": 230
+        },
+        {
+          "op": "byte",
+          "data": 13
+        },
+        {
+          "op": "byte",
+          "data": 66
+        },
+        {
+          "op": "byte",
+          "data": 102
+        },
+        {
+          "op": "byte",
+          "data": 141
+        },
+        {
+          "op": "stall"
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "overrun",
+        "receive"
+      ],
+      "failure": null,
+      "seconds": 0.019246417010435835,
+      "coverage_after": 4
+    },
+    "receive": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 143
+        },
+        {
+          "op": "byte",
+          "data": 30
+        },
+        {
+          "op": "byte",
+          "data": 56
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "abort",
+          "data": 255
+        },
+        {
+          "op": "byte",
+          "data": 3
+        },
+        {
+          "op": "byte",
+          "data": 122
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "byte",
+          "data": 223
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "byte",
+          "data": 230
+        },
+        {
+          "op": "byte",
+          "data": 13
+        },
+        {
+          "op": "byte",
+          "data": 66
+        },
+        {
+          "op": "byte",
+          "data": 102
+        },
+        {
+          "op": "byte",
+          "data": 141
+        },
+        {
+          "op": "stall"
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "overrun",
+        "receive"
+      ],
+      "failure": null,
+      "seconds": 0.019246417010435835,
+      "coverage_after": 4
+    },
+    "frame_error": {
+      "test": 2,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 255
+        },
+        {
+          "op": "byte",
+          "data": 180
+        },
+        {
+          "op": "byte",
+          "data": 33
+        },
+        {
+          "op": "bad_stop",
+          "data": 100
+        },
+        {
+          "op": "bad_stop",
+          "data": 143
+        },
+        {
+          "op": "abort",
+          "data": 246
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "bad_stop",
+          "data": 192
+        },
+        {
+          "op": "bad_stop",
+          "data": 100
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "bad_stop",
+          "data": 45
+        },
+        {
+          "op": "bad_stop",
+          "data": 31
+        },
+        {
+          "op": "byte",
+          "data": 137
+        },
+        {
+          "op": "byte",
+          "data": 172
+        },
+        {
+          "op": "abort",
+          "data": 150
+        },
+        {
+          "op": "byte",
+          "data": 255
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "frame_error",
+        "overrun",
+        "receive"
+      ],
+      "failure": null,
+      "seconds": 0.042142916994635016,
+      "coverage_after": 5
+    },
+    "recover_abort": {
+      "test": 3,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 123
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "byte",
+          "data": 71
+        },
+        {
+          "op": "byte",
+          "data": 249
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "byte",
+          "data": 121
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "bad_stop",
+          "data": 209
+        },
+        {
+          "op": "byte",
+          "data": 10
+        },
+        {
+          "op": "bad_stop",
+          "data": 252
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 203
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "abort",
+          "data": 179
+        },
+        {
+          "op": "byte",
+          "data": 61
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "frame_error",
+        "overrun",
+        "receive",
+        "recover_abort",
+        "stall_then_ready"
+      ],
+      "failure": null,
+      "seconds": 0.05944341700524092,
+      "coverage_after": 7
+    },
+    "stall_then_ready": {
+      "test": 3,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 123
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "byte",
+          "data": 71
+        },
+        {
+          "op": "byte",
+          "data": 249
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "byte",
+          "data": 121
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "bad_stop",
+          "data": 209
+        },
+        {
+          "op": "byte",
+          "data": 10
+        },
+        {
+          "op": "bad_stop",
+          "data": 252
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 203
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "abort",
+          "data": 179
+        },
+        {
+          "op": "byte",
+          "data": 61
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "frame_error",
+        "overrun",
+        "receive",
+        "recover_abort",
+        "stall_then_ready"
+      ],
+      "failure": null,
+      "seconds": 0.05944341700524092,
+      "coverage_after": 7
+    },
+    "recover_bad_stop": {
+      "test": 4,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 29
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "abort",
+          "data": 69
+        },
+        {
+          "op": "byte",
+          "data": 234
+        },
+        {
+          "op": "byte",
+          "data": 59
+        },
+        {
+          "op": "bad_stop",
+          "data": 96
+        },
+        {
+          "op": "byte",
+          "data": 132
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "abort",
+          "data": 209
+        },
+        {
+          "op": "bad_stop",
+          "data": 114
+        },
+        {
+          "op": "bad_stop",
+          "data": 1
+        },
+        {
+          "op": "byte",
+          "data": 26
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "frame_error",
+        "receive",
+        "recover_abort",
+        "recover_bad_stop"
+      ],
+      "failure": null,
+      "seconds": 0.07634629201493226,
+      "coverage_after": 8
+    },
+    "overrun_then_ready": {
+      "test": 8,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 193
+        },
+        {
+          "op": "abort",
+          "data": 126
+        },
+        {
+          "op": "bad_stop",
+          "data": 125
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "byte",
+          "data": 156
+        },
+        {
+          "op": "byte",
+          "data": 106
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 222
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "bad_stop",
+          "data": 28
+        },
+        {
+          "op": "byte",
+          "data": 194
+        },
+        {
+          "op": "byte",
+          "data": 102
+        },
+        {
+          "op": "byte",
+          "data": 4
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "abort",
+          "data": 219
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "frame_error",
+        "overrun",
+        "overrun_then_ready",
+        "receive",
+        "recover_bad_stop",
+        "stall_then_ready"
+      ],
+      "failure": null,
+      "seconds": 0.1460406249971129,
+      "coverage_after": 9
+    },
+    "bad_abort_consecutive": {
+      "test": 47,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "byte",
+          "data": 103
+        },
+        {
+          "op": "byte",
+          "data": 183
+        },
+        {
+          "op": "byte",
+          "data": 139
+        },
+        {
+          "op": "bad_stop",
+          "data": 17
+        },
+        {
+          "op": "byte",
+          "data": 253
+        },
+        {
+          "op": "bad_stop",
+          "data": 10
+        },
+        {
+          "op": "byte",
+          "data": 67
+        },
+        {
+          "op": "bad_stop",
+          "data": 43
+        },
+        {
+          "op": "abort",
+          "data": 219
+        },
+        {
+          "op": "byte",
+          "data": 220
+        },
+        {
+          "op": "byte",
+          "data": 217
+        },
+        {
+          "op": "byte",
+          "data": 148
+        },
+        {
+          "op": "byte",
+          "data": 165
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 45
+        },
+        {
+          "op": "byte",
+          "data": 198
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "bad_abort_consecutive",
+        "consecutive_frames",
+        "frame_error",
+        "receive",
+        "recover_abort",
+        "recover_bad_stop"
+      ],
+      "failure": null,
+      "seconds": 0.8668999590154272,
+      "coverage_after": 10
+    },
+    "stall_bad_overrun_drain": {
+      "test": 168,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "bad_stop",
+          "data": 63
+        },
+        {
+          "op": "bad_stop",
+          "data": 188
+        },
+        {
+          "op": "bad_stop",
+          "data": 170
+        },
+        {
+          "op": "byte",
+          "data": 249
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 86
+        },
+        {
+          "op": "abort",
+          "data": 197
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "byte",
+          "data": 50
+        },
+        {
+          "op": "bad_stop",
+          "data": 137
+        },
+        {
+          "op": "byte",
+          "data": 85
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 145
+        },
+        {
+          "op": "byte",
+          "data": 139
+        },
+        {
+          "op": "bad_stop",
+          "data": 112
+        },
+        {
+          "op": "byte",
+          "data": 126
+        }
+      ],
+      "bins": [
+        "abort_busy",
+        "consecutive_frames",
+        "frame_error",
+        "overrun",
+        "receive",
+        "recover_bad_stop",
+        "stall_bad_overrun_drain",
+        "stall_then_ready"
+      ],
+      "failure": null,
+      "seconds": 3.0739715000090655,
+      "coverage_after": 11
+    }
+  },
+  "first_failure": null,
+  "retained": 0,
+  "useful": [],
+  "model_calls": [],
+  "host_elapsed_seconds": 16.161316624988103
+}

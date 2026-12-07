@@ -1,0 +1,24 @@
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/.venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 0
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/.venv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running verification.cocotb_fifo.check_fifo_sequences (1/1)
+    50.00ns ERROR    cocotb.sfifo                       boundaries, seed=None, operation index 3, cycle 5: after_edge o_full expected 0, actual 1
+    50.00ns INFO     cocotb.sfifo                       boundaries: fail (4/15 operations, 3 bins)
+    50.00ns WARNING  ..o_sequences.check_fifo_sequences 1 FIFO sequence(s) had checker mismatches
+                                                        assert not [{'actual': {'after_edge': {'o_data': 10, 'o_empty': 0, 'o_fill': 3, 'o_full': 1}, 'before_edge': {'o_data': 10, 'o_em...'o_full': 0}, 'before_edge': {'o_data': 10, 'o_empty': 0, 'o_fill': 2, 'o_full': 0}}, 'expected_read_data': None, ...}]
+                                                        Traceback (most recent call last):
+                                                          File "/Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/verification/cocotb_fifo.py", line 137, in check_fifo_sequences
+                                                            assert not failures, f"{len(failures)} FIFO sequence(s) had checker mismatches"
+                                                        AssertionError: 1 FIFO sequence(s) had checker mismatches
+                                                        assert not [{'actual': {'after_edge': {'o_data': 10, 'o_empty': 0, 'o_fill': 3, 'o_full': 1}, 'before_edge': {'o_data': 10, 'o_em...'o_full': 0}, 'before_edge': {'o_data': 10, 'o_empty': 0, 'o_fill': 2, 'o_full': 0}}, 'expected_read_data': None, ...}]
+    50.00ns WARNING  cocotb.regression                  verification.cocotb_fifo.check_fifo_sequences failed
+    50.00ns INFO     cocotb.regression                  *******************************************************************************************************
+                                                        ** TEST                                           STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *******************************************************************************************************
+                                                        ** verification.cocotb_fifo.check_fifo_sequences   FAIL          50.00           0.00      47042.44  **
+                                                        *******************************************************************************************************
+                                                        ** TESTS=1 PASS=0 FAIL=1 SKIP=0                                  50.00           0.00      14671.55  **
+                                                        *******************************************************************************************************

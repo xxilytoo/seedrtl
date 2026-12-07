@@ -1,0 +1,99 @@
+[
+  {
+    "operations": [
+      {
+        "op": "reset"
+      },
+      {
+        "op": "write",
+        "data": 0
+      },
+      {
+        "op": "write",
+        "data": 1
+      },
+      {
+        "op": "write",
+        "data": 2
+      },
+      {
+        "op": "write",
+        "data": 3
+      },
+      {
+        "op": "write",
+        "data": 4
+      },
+      {
+        "op": "write",
+        "data": 5
+      },
+      {
+        "op": "write",
+        "data": 6
+      },
+      {
+        "op": "write",
+        "data": 7
+      },
+      {
+        "op": "write",
+        "data": 8
+      },
+      {
+        "op": "read_write",
+        "data": 0
+      },
+      {
+        "op": "read_write",
+        "data": 1
+      },
+      {
+        "op": "read_write",
+        "data": 2
+      },
+      {
+        "op": "read_write",
+        "data": 3
+      },
+      {
+        "op": "read_write",
+        "data": 4
+      },
+      {
+        "op": "read_write",
+        "data": 5
+      },
+      {
+        "op": "read_write",
+        "data": 6
+      },
+      {
+        "op": "read_write",
+        "data": 7
+      },
+      {
+        "op": "read_write",
+        "data": 8
+      },
+      {
+        "op": "reset"
+      }
+    ],
+    "bins": [
+      "empty_to_nonempty",
+      "full_reached",
+      "full_to_not_full",
+      "nonempty_to_empty",
+      "read_accepted",
+      "reset_while_empty",
+      "reset_with_data",
+      "simultaneous_both_accepted",
+      "simultaneous_while_full",
+      "six_exchanges",
+      "write_accepted",
+      "write_while_full"
+    ],
+    "failure": null
+  }
+]

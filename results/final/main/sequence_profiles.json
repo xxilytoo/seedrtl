@@ -1,0 +1,1925 @@
+[
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "random",
+    "path": "fifo/reference/689-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "random",
+    "path": "fifo/reference/689-random",
+    "origin": "random",
+    "sequences": 24223,
+    "operations": 387568,
+    "any_selected": 131,
+    "full_reset_refill": 41,
+    "blocked_write_drain": 87,
+    "fill_drain_refill": 3,
+    "goal_counts": {
+      "full_reset_refill": 41,
+      "blocked_write_drain": 87,
+      "six_exchanges": 0,
+      "fill_drain_refill": 3,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "guided",
+    "path": "fifo/reference/689-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "guided",
+    "path": "fifo/reference/689-guided",
+    "origin": "mutation",
+    "sequences": 24633,
+    "operations": 396321,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "initial",
+    "path": "fifo/reference/689-initial",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "initial",
+    "path": "fifo/reference/689-initial",
+    "origin": "mutation",
+    "sequences": 10589,
+    "operations": 170366,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "fifo/reference/689-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 20,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "fifo/reference/689-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "fifo/reference/689-feedback",
+    "origin": "mutation",
+    "sequences": 6643,
+    "operations": 121838,
+    "six_exchanges": 2821,
+    "any_selected": 3020,
+    "full_reset_refill": 1257,
+    "goal_counts": {
+      "full_reset_refill": 1257,
+      "blocked_write_drain": 0,
+      "six_exchanges": 2821,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "fifo/reference/689-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "guided",
+    "path": "fifo/reference/690-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "guided",
+    "path": "fifo/reference/690-guided",
+    "origin": "mutation",
+    "sequences": 24226,
+    "operations": 389819,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "initial",
+    "path": "fifo/reference/690-initial",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "initial",
+    "path": "fifo/reference/690-initial",
+    "origin": "mutation",
+    "sequences": 10498,
+    "operations": 168955,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "fifo/reference/690-feedback",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "fifo/reference/690-feedback",
+    "origin": "mutation",
+    "sequences": 4386,
+    "operations": 71595,
+    "any_selected": 795,
+    "six_exchanges": 740,
+    "full_reset_refill": 252,
+    "goal_counts": {
+      "full_reset_refill": 252,
+      "blocked_write_drain": 0,
+      "six_exchanges": 740,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "fifo/reference/690-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 17,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "random",
+    "path": "fifo/reference/690-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "random",
+    "path": "fifo/reference/690-random",
+    "origin": "random",
+    "sequences": 23966,
+    "operations": 383456,
+    "any_selected": 143,
+    "six_exchanges": 6,
+    "blocked_write_drain": 89,
+    "full_reset_refill": 48,
+    "goal_counts": {
+      "full_reset_refill": 48,
+      "blocked_write_drain": 89,
+      "six_exchanges": 6,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "initial",
+    "path": "fifo/reference/691-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 18,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "initial",
+    "path": "fifo/reference/691-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "initial",
+    "path": "fifo/reference/691-initial",
+    "origin": "mutation",
+    "sequences": 11119,
+    "operations": 197336,
+    "six_exchanges": 5909,
+    "any_selected": 6461,
+    "full_reset_refill": 2424,
+    "goal_counts": {
+      "full_reset_refill": 2424,
+      "blocked_write_drain": 0,
+      "six_exchanges": 5909,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "fifo/reference/691-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 18,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "fifo/reference/691-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "fifo/reference/691-feedback",
+    "origin": "mutation",
+    "sequences": 3970,
+    "operations": 70408,
+    "six_exchanges": 2091,
+    "any_selected": 2291,
+    "full_reset_refill": 843,
+    "goal_counts": {
+      "full_reset_refill": 843,
+      "blocked_write_drain": 0,
+      "six_exchanges": 2091,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "fifo/reference/691-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "random",
+    "path": "fifo/reference/691-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "random",
+    "path": "fifo/reference/691-random",
+    "origin": "random",
+    "sequences": 24210,
+    "operations": 387360,
+    "any_selected": 125,
+    "blocked_write_drain": 74,
+    "full_reset_refill": 42,
+    "six_exchanges": 7,
+    "fill_drain_refill": 2,
+    "goal_counts": {
+      "full_reset_refill": 42,
+      "blocked_write_drain": 74,
+      "six_exchanges": 7,
+      "fill_drain_refill": 2,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "guided",
+    "path": "fifo/reference/691-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "guided",
+    "path": "fifo/reference/691-guided",
+    "origin": "mutation",
+    "sequences": 24138,
+    "operations": 388321,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "fifo/reference/692-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 18,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "fifo/reference/692-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 1,
+    "blocked_write_drain": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 1,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "fifo/reference/692-feedback",
+    "origin": "mutation",
+    "sequences": 5351,
+    "operations": 88199,
+    "any_selected": 2271,
+    "six_exchanges": 858,
+    "blocked_write_drain": 865,
+    "full_reset_refill": 579,
+    "goal_counts": {
+      "full_reset_refill": 579,
+      "blocked_write_drain": 865,
+      "six_exchanges": 858,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "fifo/reference/692-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 18,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "random",
+    "path": "fifo/reference/692-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 1,
+    "blocked_write_drain": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 1,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "random",
+    "path": "fifo/reference/692-random",
+    "origin": "random",
+    "sequences": 23903,
+    "operations": 382448,
+    "any_selected": 117,
+    "full_reset_refill": 39,
+    "blocked_write_drain": 72,
+    "six_exchanges": 5,
+    "fill_drain_refill": 1,
+    "goal_counts": {
+      "full_reset_refill": 39,
+      "blocked_write_drain": 72,
+      "six_exchanges": 5,
+      "fill_drain_refill": 1,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "guided",
+    "path": "fifo/reference/692-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 1,
+    "blocked_write_drain": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 1,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "guided",
+    "path": "fifo/reference/692-guided",
+    "origin": "mutation",
+    "sequences": 23834,
+    "operations": 383196,
+    "any_selected": 6607,
+    "blocked_write_drain": 3842,
+    "full_reset_refill": 2878,
+    "goal_counts": {
+      "full_reset_refill": 2878,
+      "blocked_write_drain": 3842,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "initial",
+    "path": "fifo/reference/692-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 18,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "initial",
+    "path": "fifo/reference/692-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 1,
+    "blocked_write_drain": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 1,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "initial",
+    "path": "fifo/reference/692-initial",
+    "origin": "mutation",
+    "sequences": 12112,
+    "operations": 199624,
+    "any_selected": 5226,
+    "six_exchanges": 1946,
+    "blocked_write_drain": 1894,
+    "full_reset_refill": 1455,
+    "goal_counts": {
+      "full_reset_refill": 1455,
+      "blocked_write_drain": 1894,
+      "six_exchanges": 1946,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "random",
+    "path": "fifo/reference/693-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "random",
+    "path": "fifo/reference/693-random",
+    "origin": "random",
+    "sequences": 23809,
+    "operations": 380944,
+    "any_selected": 124,
+    "blocked_write_drain": 86,
+    "six_exchanges": 2,
+    "full_reset_refill": 36,
+    "goal_counts": {
+      "full_reset_refill": 36,
+      "blocked_write_drain": 86,
+      "six_exchanges": 2,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "guided",
+    "path": "fifo/reference/693-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "guided",
+    "path": "fifo/reference/693-guided",
+    "origin": "mutation",
+    "sequences": 24312,
+    "operations": 391115,
+    "any_selected": 3760,
+    "full_reset_refill": 3760,
+    "goal_counts": {
+      "full_reset_refill": 3760,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "initial",
+    "path": "fifo/reference/693-initial",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "initial",
+    "path": "fifo/reference/693-initial",
+    "origin": "mutation",
+    "sequences": 10565,
+    "operations": 169911,
+    "any_selected": 1627,
+    "full_reset_refill": 1627,
+    "goal_counts": {
+      "full_reset_refill": 1627,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "fifo/reference/693-feedback",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 0,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "fifo/reference/693-feedback",
+    "origin": "mutation",
+    "sequences": 1884,
+    "operations": 31526,
+    "any_selected": 412,
+    "full_reset_refill": 259,
+    "six_exchanges": 154,
+    "goal_counts": {
+      "full_reset_refill": 259,
+      "blocked_write_drain": 0,
+      "six_exchanges": 154,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "fifo",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "fifo/reference/693-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "six_exchanges": 1,
+    "any_selected": 1,
+    "goal_counts": {
+      "full_reset_refill": 0,
+      "blocked_write_drain": 0,
+      "six_exchanges": 1,
+      "fill_drain_refill": 0,
+      "edge_values_after_full_reset": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "random",
+    "path": "uart/reference/689-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 1,
+    "bad_abort_consecutive": 1,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 1,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "random",
+    "path": "uart/reference/689-random",
+    "origin": "random",
+    "sequences": 876,
+    "operations": 14016,
+    "any_selected": 50,
+    "overrun_then_ready": 31,
+    "bad_abort_consecutive": 17,
+    "stall_bad_overrun_drain": 2,
+    "goal_counts": {
+      "overrun_then_ready": 31,
+      "stall_bad_overrun_drain": 2,
+      "bad_abort_consecutive": 17,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "guided",
+    "path": "uart/reference/689-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 1,
+    "bad_abort_consecutive": 1,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 1,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "guided",
+    "path": "uart/reference/689-guided",
+    "origin": "mutation",
+    "sequences": 809,
+    "operations": 12944,
+    "any_selected": 343,
+    "bad_abort_consecutive": 131,
+    "overrun_then_ready": 115,
+    "stall_bad_overrun_drain": 97,
+    "goal_counts": {
+      "overrun_then_ready": 115,
+      "stall_bad_overrun_drain": 97,
+      "bad_abort_consecutive": 131,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "initial",
+    "path": "uart/reference/689-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "initial",
+    "path": "uart/reference/689-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 1,
+    "bad_abort_consecutive": 1,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 1,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "initial",
+    "path": "uart/reference/689-initial",
+    "origin": "mutation",
+    "sequences": 513,
+    "operations": 8294,
+    "any_selected": 149,
+    "bad_abort_consecutive": 75,
+    "overrun_then_ready": 75,
+    "goal_counts": {
+      "overrun_then_ready": 75,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 75,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "uart/reference/689-feedback",
+    "origin": "llm_initial",
+    "sequences": 2,
+    "operations": 17,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "uart/reference/689-feedback",
+    "origin": "warmup",
+    "sequences": 10,
+    "operations": 160,
+    "any_selected": 1,
+    "bad_abort_consecutive": 1,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 1,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "uart/reference/689-feedback",
+    "origin": "mutation",
+    "sequences": 535,
+    "operations": 8646,
+    "any_selected": 163,
+    "bad_abort_consecutive": 82,
+    "overrun_then_ready": 82,
+    "goal_counts": {
+      "overrun_then_ready": 82,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 82,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 689,
+    "arm": "feedback",
+    "path": "uart/reference/689-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "guided",
+    "path": "uart/reference/690-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "guided",
+    "path": "uart/reference/690-guided",
+    "origin": "mutation",
+    "sequences": 832,
+    "operations": 13694,
+    "any_selected": 238,
+    "bad_abort_consecutive": 220,
+    "overrun_then_ready": 83,
+    "goal_counts": {
+      "overrun_then_ready": 83,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 220,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "initial",
+    "path": "uart/reference/690-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "initial",
+    "path": "uart/reference/690-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "initial",
+    "path": "uart/reference/690-initial",
+    "origin": "mutation",
+    "sequences": 611,
+    "operations": 9734,
+    "any_selected": 84,
+    "overrun_then_ready": 45,
+    "stall_bad_overrun_drain": 39,
+    "goal_counts": {
+      "overrun_then_ready": 45,
+      "stall_bad_overrun_drain": 39,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "uart/reference/690-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "uart/reference/690-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "uart/reference/690-feedback",
+    "origin": "mutation",
+    "sequences": 447,
+    "operations": 7149,
+    "any_selected": 35,
+    "overrun_then_ready": 20,
+    "stall_bad_overrun_drain": 15,
+    "goal_counts": {
+      "overrun_then_ready": 20,
+      "stall_bad_overrun_drain": 15,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "feedback",
+    "path": "uart/reference/690-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "random",
+    "path": "uart/reference/690-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 690,
+    "arm": "random",
+    "path": "uart/reference/690-random",
+    "origin": "random",
+    "sequences": 856,
+    "operations": 13696,
+    "any_selected": 45,
+    "overrun_then_ready": 16,
+    "bad_abort_consecutive": 24,
+    "stall_bad_overrun_drain": 5,
+    "goal_counts": {
+      "overrun_then_ready": 16,
+      "stall_bad_overrun_drain": 5,
+      "bad_abort_consecutive": 24,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "initial",
+    "path": "uart/reference/691-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "initial",
+    "path": "uart/reference/691-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "initial",
+    "path": "uart/reference/691-initial",
+    "origin": "mutation",
+    "sequences": 516,
+    "operations": 8234,
+    "any_selected": 60,
+    "stall_bad_overrun_drain": 48,
+    "bad_abort_consecutive": 12,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 48,
+      "bad_abort_consecutive": 12,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "uart/reference/691-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "uart/reference/691-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "feedback",
+    "path": "uart/reference/691-feedback",
+    "origin": "mutation",
+    "sequences": 379,
+    "operations": 6056,
+    "any_selected": 24,
+    "stall_bad_overrun_drain": 24,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 24,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "random",
+    "path": "uart/reference/691-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "random",
+    "path": "uart/reference/691-random",
+    "origin": "random",
+    "sequences": 858,
+    "operations": 13728,
+    "any_selected": 36,
+    "overrun_then_ready": 15,
+    "stall_bad_overrun_drain": 3,
+    "bad_abort_consecutive": 19,
+    "goal_counts": {
+      "overrun_then_ready": 15,
+      "stall_bad_overrun_drain": 3,
+      "bad_abort_consecutive": 19,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "guided",
+    "path": "uart/reference/691-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 691,
+    "arm": "guided",
+    "path": "uart/reference/691-guided",
+    "origin": "mutation",
+    "sequences": 853,
+    "operations": 13506,
+    "any_selected": 385,
+    "stall_bad_overrun_drain": 223,
+    "bad_abort_consecutive": 206,
+    "overrun_then_ready": 82,
+    "goal_counts": {
+      "overrun_then_ready": 82,
+      "stall_bad_overrun_drain": 223,
+      "bad_abort_consecutive": 206,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "uart/reference/692-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 11,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "uart/reference/692-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "uart/reference/692-feedback",
+    "origin": "mutation",
+    "sequences": 537,
+    "operations": 8567,
+    "any_selected": 159,
+    "overrun_then_ready": 100,
+    "bad_abort_consecutive": 62,
+    "goal_counts": {
+      "overrun_then_ready": 100,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 62,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "feedback",
+    "path": "uart/reference/692-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "random",
+    "path": "uart/reference/692-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "random",
+    "path": "uart/reference/692-random",
+    "origin": "random",
+    "sequences": 865,
+    "operations": 13840,
+    "any_selected": 43,
+    "overrun_then_ready": 19,
+    "bad_abort_consecutive": 19,
+    "stall_bad_overrun_drain": 6,
+    "goal_counts": {
+      "overrun_then_ready": 19,
+      "stall_bad_overrun_drain": 6,
+      "bad_abort_consecutive": 19,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "guided",
+    "path": "uart/reference/692-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "guided",
+    "path": "uart/reference/692-guided",
+    "origin": "mutation",
+    "sequences": 957,
+    "operations": 15108,
+    "any_selected": 370,
+    "overrun_then_ready": 164,
+    "bad_abort_consecutive": 197,
+    "stall_bad_overrun_drain": 56,
+    "goal_counts": {
+      "overrun_then_ready": 164,
+      "stall_bad_overrun_drain": 56,
+      "bad_abort_consecutive": 197,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "initial",
+    "path": "uart/reference/692-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 11,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "initial",
+    "path": "uart/reference/692-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 692,
+    "arm": "initial",
+    "path": "uart/reference/692-initial",
+    "origin": "mutation",
+    "sequences": 713,
+    "operations": 11376,
+    "any_selected": 211,
+    "overrun_then_ready": 130,
+    "bad_abort_consecutive": 84,
+    "goal_counts": {
+      "overrun_then_ready": 130,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 84,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "random",
+    "path": "uart/reference/693-random",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 1,
+    "overrun_then_ready": 1,
+    "goal_counts": {
+      "overrun_then_ready": 1,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "random",
+    "path": "uart/reference/693-random",
+    "origin": "random",
+    "sequences": 864,
+    "operations": 13824,
+    "any_selected": 47,
+    "bad_abort_consecutive": 24,
+    "overrun_then_ready": 21,
+    "stall_bad_overrun_drain": 2,
+    "goal_counts": {
+      "overrun_then_ready": 21,
+      "stall_bad_overrun_drain": 2,
+      "bad_abort_consecutive": 24,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "guided",
+    "path": "uart/reference/693-guided",
+    "origin": "warmup",
+    "sequences": 12,
+    "operations": 192,
+    "any_selected": 1,
+    "overrun_then_ready": 1,
+    "goal_counts": {
+      "overrun_then_ready": 1,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "guided",
+    "path": "uart/reference/693-guided",
+    "origin": "mutation",
+    "sequences": 879,
+    "operations": 14066,
+    "any_selected": 159,
+    "overrun_then_ready": 153,
+    "bad_abort_consecutive": 34,
+    "goal_counts": {
+      "overrun_then_ready": 153,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 34,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "initial",
+    "path": "uart/reference/693-initial",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "initial",
+    "path": "uart/reference/693-initial",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 1,
+    "overrun_then_ready": 1,
+    "goal_counts": {
+      "overrun_then_ready": 1,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "initial",
+    "path": "uart/reference/693-initial",
+    "origin": "mutation",
+    "sequences": 580,
+    "operations": 9290,
+    "overrun_then_ready": 172,
+    "any_selected": 188,
+    "bad_abort_consecutive": 60,
+    "goal_counts": {
+      "overrun_then_ready": 172,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 60,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "uart/reference/693-feedback",
+    "origin": "llm_initial",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "uart/reference/693-feedback",
+    "origin": "warmup",
+    "sequences": 11,
+    "operations": 176,
+    "any_selected": 1,
+    "overrun_then_ready": 1,
+    "goal_counts": {
+      "overrun_then_ready": 1,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "uart/reference/693-feedback",
+    "origin": "mutation",
+    "sequences": 354,
+    "operations": 5672,
+    "overrun_then_ready": 111,
+    "any_selected": 120,
+    "bad_abort_consecutive": 40,
+    "goal_counts": {
+      "overrun_then_ready": 111,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 40,
+      "alternating_bit_burst": 0
+    }
+  },
+  {
+    "dut": "uart",
+    "variant": "reference",
+    "seed": 693,
+    "arm": "feedback",
+    "path": "uart/reference/693-feedback",
+    "origin": "llm_feedback",
+    "sequences": 1,
+    "operations": 24,
+    "any_selected": 0,
+    "goal_counts": {
+      "overrun_then_ready": 0,
+      "stall_bad_overrun_drain": 0,
+      "bad_abort_consecutive": 0,
+      "alternating_bit_burst": 0
+    }
+  }
+]

@@ -1,0 +1,477 @@
+{
+  "elapsed_seconds": 5.108032374992035,
+  "tests": 2,
+  "over_budget_tests": 0,
+  "bins": [
+    "abort_busy"
+  ],
+  "coverage_total": 12,
+  "first_hits": {
+    "abort_busy": {
+      "test": 2,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "abort",
+          "data": 9
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "abort",
+          "data": 172
+        },
+        {
+          "op": "bad_stop",
+          "data": 173
+        },
+        {
+          "op": "byte",
+          "data": 74
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "byte",
+          "data": 103
+        },
+        {
+          "op": "byte",
+          "data": 97
+        },
+        {
+          "op": "stall"
+        },
+        {
+          "op": "idle"
+        },
+        {
+          "op": "bad_stop",
+          "data": 43
+        },
+        {
+          "op": "bad_stop",
+          "data": 167
+        },
+        {
+          "op": "byte",
+          "data": 189
+        },
+        {
+          "op": "bad_stop",
+          "data": 60
+        },
+        {
+          "op": "ready"
+        },
+        {
+          "op": "bad_stop",
+          "data": 192
+        }
+      ],
+      "bins": [
+        "abort_busy"
+      ],
+      "failure": {
+        "operation_index": 3,
+        "cycle": 190,
+        "expected": {
+          "received": [],
+          "errors": [
+            "frame"
+          ],
+          "pending": null
+        },
+        "actual": {
+          "received": [],
+          "errors": [],
+          "pending": null,
+          "busy_seen": true
+        }
+      },
+      "seconds": 5.107905792014208,
+      "coverage_after": 1
+    }
+  },
+  "first_failure": {
+    "test": 2,
+    "origin": "warmup",
+    "parent": null,
+    "mutation": null,
+    "operations": [
+      {
+        "op": "abort",
+        "data": 9
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "abort",
+        "data": 172
+      },
+      {
+        "op": "bad_stop",
+        "data": 173
+      },
+      {
+        "op": "byte",
+        "data": 74
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "byte",
+        "data": 103
+      },
+      {
+        "op": "byte",
+        "data": 97
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "bad_stop",
+        "data": 43
+      },
+      {
+        "op": "bad_stop",
+        "data": 167
+      },
+      {
+        "op": "byte",
+        "data": 189
+      },
+      {
+        "op": "bad_stop",
+        "data": 60
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "bad_stop",
+        "data": 192
+      }
+    ],
+    "bins": [
+      "abort_busy"
+    ],
+    "failure": {
+      "operation_index": 3,
+      "cycle": 190,
+      "expected": {
+        "received": [],
+        "errors": [
+          "frame"
+        ],
+        "pending": null
+      },
+      "actual": {
+        "received": [],
+        "errors": [],
+        "pending": null,
+        "busy_seen": true
+      }
+    },
+    "seconds": 5.107905792014208,
+    "coverage_after": 1
+  },
+  "retained": 0,
+  "useful": [],
+  "model_calls": [
+    {
+      "prompt_version": "seedrtl-final-v1",
+      "targets": [
+        "overrun_then_ready",
+        "stall_bad_overrun_drain",
+        "bad_abort_consecutive"
+      ],
+      "request": {
+        "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "UART receiver, fixed 8N1 and 8 clocks per bit. Start ready with no buffered byte.\nbyte with 8-bit data sends a good frame. bad_stop with data sends a frame with a low stop bit.\nabort with data sends part of a frame then resets the receiver. stall lowers output ready;\nready raises it, releasing any pending byte. idle adds a short gap; reset clears receive state.\nA second good byte while stalled replaces the buffered byte and raises overrun. A bad_stop\nsignals a framing error while preserving any stalled byte.\n\nTesting goals still of interest:\n- overrun_then_ready: While stalled, receive two bytes and then accept the replacement byte.\n- stall_bad_overrun_drain: Stall, send a good byte, send a bad stop frame, send a good byte, then release ready.\n- bad_abort_consecutive: Send a bad stop frame, abort a frame, then receive two consecutive good frames.\n\nGenerate up to 2 distinct test sequences, around 8\u201314 operations each. Each test starts from reset. Combine goals when possible. Return only a JSON object {\"sequences\":[[{\"op\":\"...\"}]]}, with no additional fields or explanations."
+          }
+        ],
+        "seed": 689,
+        "temperature": 0.2,
+        "max_tokens": 630,
+        "stream": false,
+        "response_format": {
+          "type": "json_schema",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "sequences": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 2,
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "op": {
+                            "enum": [
+                              "idle",
+                              "ready",
+                              "reset",
+                              "stall"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "op"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "op": {
+                            "enum": [
+                              "abort",
+                              "bad_stop",
+                              "byte"
+                            ]
+                          },
+                          "data": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 255
+                          }
+                        },
+                        "required": [
+                          "op",
+                          "data"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 24
+                }
+              }
+            },
+            "required": [
+              "sequences"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "decisions": [
+        {
+          "status": "valid",
+          "operations": [
+            {
+              "op": "reset"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            }
+          ]
+        },
+        {
+          "status": "duplicate",
+          "operations": [
+            {
+              "op": "reset"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            }
+          ]
+        }
+      ],
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"sequences\":[\n    [\n      {\"op\":\"reset\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"}\n    ],\n    [\n      {\"op\":\"reset\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"},\n      {\"op\":\"idle\"}\n    ]\n  ]\n}"
+            }
+          }
+        ],
+        "created": 1796623886,
+        "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+        "system_fingerprint": "b13032-845648f8a",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 310,
+          "prompt_tokens": 270,
+          "total_tokens": 580,
+          "prompt_tokens_details": {
+            "cached_tokens": 217
+          }
+        },
+        "id": "chatcmpl-GBNiofd6udWGUOoEsXibmyegbZ3ZlR68",
+        "timings": {
+          "cache_n": 217,
+          "prompt_n": 53,
+          "prompt_ms": 200.306,
+          "prompt_per_token_ms": 3.779358490566038,
+          "prompt_per_second": 264.59516939083204,
+          "predicted_n": 310,
+          "predicted_ms": 4890.528,
+          "predicted_per_token_ms": 15.826951456310681,
+          "predicted_per_second": 63.18336179651767
+        }
+      },
+      "provider_charge_usd": 0,
+      "inference_seconds": 5.098863374994835,
+      "total_seconds": 5.098935415997403,
+      "stage": "llm_initial",
+      "completed_seconds": 5.098947166989092
+    }
+  ],
+  "host_elapsed_seconds": 5.252005624992307
+}

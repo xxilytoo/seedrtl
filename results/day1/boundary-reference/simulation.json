@@ -1,0 +1,26 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "boundaries",
+      "seed": null,
+      "operations_requested": 15,
+      "operations_executed": 15,
+      "simulation_time_ns": 160,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 160
+}

@@ -1,0 +1,8 @@
+0.00.022.229 I srv  llama_server: initializing ...
+0.00.022.233 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.023.340 I srv  init_listene: The UI is disabled
+0.00.023.342 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.023.693 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.024.382 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 18089
+0.00.024.414 I srv    operator(): operator(): cleaning up before exit...
+0.00.024.753 E srv  server_run_i: exiting due to HTTP server error

@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="0" />
+    <testcase name="final_study" classname="verification.cocotb_study" file="/Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/verification/cocotb_study.py" lineno="134" time="0.0012180805206298828" sim_time_ns="80.0" ratio_time="65677.10315130162" />
+  </testsuite>
+</testsuites>

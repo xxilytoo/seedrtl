@@ -1,0 +1,23 @@
+{
+  "count": 64,
+  "warmup": 12,
+  "length": 16,
+  "max_length": 24,
+  "seeds": [
+    689,
+    690,
+    691
+  ],
+  "variants": [
+    "reference",
+    "early_full"
+  ],
+  "code_commit": "1e2b6ef15f44f044f55a2813e229b7a5427080b7",
+  "started_at_utc": "2026-12-07T03:30:36.457928+00:00",
+  "budget_unit": "sequences",
+  "selected_bins": [
+    "full_reached",
+    "simultaneous_while_full",
+    "write_burst_then_read_burst"
+  ]
+}

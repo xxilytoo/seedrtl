@@ -1,0 +1,60 @@
++zsh:9> .venv/bin/python -m pip --disable-pip-version-check check
+WARNING: The directory '/Users/schin/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+No broken requirements found.
++zsh:10> .venv/bin/python -m pytest -q tests
+.............................................                            [100%]
+45 passed in 0.04s
++zsh:11> .venv/bin/python -m experiments.run_fifo replay tests/sequences/basic.json tests/sequences/boundaries.json tests/sequences/reset.json tests/sequences/mixed.json --out ../../work/p3_2/verification/directed
+PASS reference: 4 sequence(s), 33/33 operations, 14/14 bins, 370 ns simulated, 0.165 s elapsed, 0 checker failure(s)
+Results in ../../work/p3_2/verification/directed
++zsh:12> .venv/bin/python -m experiments.run_fifo random --seed 689 --count 12 --length 48 --out ../../work/p3_2/verification/random-day1
+PASS reference: 12 sequence(s), 576/576 operations, 14/14 bins, 5880 ns simulated, 0.161 s elapsed, 0 checker failure(s)
+Results in ../../work/p3_2/verification/random-day1
++zsh:13> rc=0 
++zsh:14> .venv/bin/python -m experiments.run_fifo replay results/day1/fault/failure-001.json --variant early_full --out ../../work/p3_2/verification/fault
+FAIL early_full: 1 sequence(s), 4/15 operations, 3/14 bins, 50 ns simulated, 0.135 s elapsed, 1 checker failure(s)
+  boundaries index 3 cycle 5: after_edge o_full expected 0, actual 1. Replay ../../work/p3_2/verification/fault/failure-001.json
+Results in ../../work/p3_2/verification/fault
++zsh:14> rc=1 
++zsh:15> test 1 -eq 1
++zsh:16> cmp results/day1/directed/trace.jsonl ../../work/p3_2/verification/directed/trace.jsonl
++zsh:17> cmp results/day1/random/trace.jsonl ../../work/p3_2/verification/random-day1/trace.jsonl
++zsh:18> cmp results/day1/fault/trace.jsonl ../../work/p3_2/verification/fault/trace.jsonl
++zsh:19> .venv/bin/python -m experiments.pilot --out ../../work/p3_2/verification/pilot-repeat --seeds 689 690 691 --count 64 --warmup 12 --length 16 --max-length 24
+reference seed 689 random: 14/14 bins, 0 checker failures, 0 retained
+reference seed 689 guided: 14/14 bins, 0 checker failures, 3 retained
+reference seed 690 guided: 14/14 bins, 0 checker failures, 5 retained
+reference seed 690 random: 14/14 bins, 0 checker failures, 0 retained
+reference seed 691 random: 14/14 bins, 0 checker failures, 0 retained
+reference seed 691 guided: 14/14 bins, 0 checker failures, 4 retained
+early_full seed 689 random: 10/14 bins, 48 checker failures, 0 retained
+early_full seed 689 guided: 10/14 bins, 11 checker failures, 3 retained
+early_full seed 690 guided: 10/14 bins, 15 checker failures, 3 retained
+early_full seed 690 random: 10/14 bins, 46 checker failures, 0 retained
+early_full seed 691 random: 10/14 bins, 50 checker failures, 0 retained
+early_full seed 691 guided: 10/14 bins, 15 checker failures, 2 retained
++zsh:20> .venv/bin/python -m experiments.llm_seed --replay results/p3_2/llm/generated.json --seed 689 --out ../../work/p3_2/verification/llm-replay
+{
+  "seed": "llm-001",
+  "status": "pass",
+  "coverage_bins": [
+    "empty_to_nonempty",
+    "full_reached",
+    "full_to_not_full",
+    "read_accepted",
+    "simultaneous_both_accepted",
+    "simultaneous_while_full",
+    "write_accepted",
+    "write_while_full"
+  ],
+  "targets_reached": [
+    "simultaneous_while_full"
+  ],
+  "retained": true,
+  "descendants_executed": 5,
+  "trial_status": "pass",
+  "trial_coverage": 10
+}
++zsh:21> set +x
+All 12 pilot reruns matched inputs, corpus, coverage, and RTL traces.
+Offline model-seed replay matched inputs, corpus, coverage, RTL traces, and the admission result.

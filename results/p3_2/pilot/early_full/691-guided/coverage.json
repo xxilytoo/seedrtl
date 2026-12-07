@@ -1,0 +1,90 @@
+{
+  "reached": 10,
+  "total": 14,
+  "bins": [
+    {
+      "bin": "write_accepted",
+      "goal": "Successful write",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "read_accepted",
+      "goal": "Successful read",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "empty_to_nonempty",
+      "goal": "Empty to nonempty",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "nonempty_to_empty",
+      "goal": "Nonempty to empty",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "full_reached",
+      "goal": "Full reached",
+      "reached": false,
+      "first_sequence": null
+    },
+    {
+      "bin": "full_to_not_full",
+      "goal": "Full to not full",
+      "reached": false,
+      "first_sequence": null
+    },
+    {
+      "bin": "read_while_empty",
+      "goal": "Read attempt while empty",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "write_while_full",
+      "goal": "Write attempt while full",
+      "reached": false,
+      "first_sequence": null
+    },
+    {
+      "bin": "reset_while_empty",
+      "goal": "Explicit reset while empty",
+      "reached": true,
+      "first_sequence": "case-002"
+    },
+    {
+      "bin": "reset_with_data",
+      "goal": "Explicit reset while containing data",
+      "reached": true,
+      "first_sequence": "case-004"
+    },
+    {
+      "bin": "write_burst_then_read_burst",
+      "goal": "At least two accepted writes then two accepted reads",
+      "reached": true,
+      "first_sequence": "case-005"
+    },
+    {
+      "bin": "simultaneous_both_accepted",
+      "goal": "Simultaneous read and write, both accepted",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "simultaneous_while_empty",
+      "goal": "Simultaneous request while empty, write accepted",
+      "reached": true,
+      "first_sequence": "case-001"
+    },
+    {
+      "bin": "simultaneous_while_full",
+      "goal": "Simultaneous request while full, read accepted",
+      "reached": false,
+      "first_sequence": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "elapsed_seconds": 2.5402126670232974,
+  "tests": 2,
+  "over_budget_tests": 0,
+  "bins": [],
+  "coverage_total": 12,
+  "first_hits": {},
+  "first_failure": {
+    "test": 2,
+    "origin": "warmup",
+    "parent": null,
+    "mutation": null,
+    "operations": [
+      {
+        "op": "reset"
+      },
+      {
+        "op": "bad_stop",
+        "data": 11
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "byte",
+        "data": 81
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "byte",
+        "data": 20
+      },
+      {
+        "op": "byte",
+        "data": 174
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "bad_stop",
+        "data": 108
+      },
+      {
+        "op": "byte",
+        "data": 117
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 169
+      },
+      {
+        "op": "bad_stop",
+        "data": 231
+      },
+      {
+        "op": "byte",
+        "data": 193
+      },
+      {
+        "op": "bad_stop",
+        "data": 199
+      },
+      {
+        "op": "byte",
+        "data": 255
+      }
+    ],
+    "bins": [],
+    "failure": {
+      "operation_index": 1,
+      "cycle": 98,
+      "expected": {
+        "received": [],
+        "errors": [
+          "frame"
+        ],
+        "pending": null
+      },
+      "actual": {
+        "received": [],
+        "errors": [],
+        "pending": null,
+        "busy_seen": true
+      }
+    },
+    "seconds": 2.54010520799784,
+    "coverage_after": 0
+  },
+  "retained": 0,
+  "useful": [],
+  "model_calls": [
+    {
+      "prompt_version": "seedrtl-final-v1",
+      "targets": [
+        "overrun_then_ready",
+        "stall_bad_overrun_drain",
+        "bad_abort_consecutive"
+      ],
+      "request": {
+        "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "UART receiver, fixed 8N1 and 8 clocks per bit. Start ready with no buffered byte.\nbyte with 8-bit data sends a good frame. bad_stop with data sends a frame with a low stop bit.\nabort with data sends part of a frame then resets the receiver. stall lowers output ready;\nready raises it, releasing any pending byte. idle adds a short gap; reset clears receive state.\nA second good byte while stalled replaces the buffered byte and raises overrun. A bad_stop\nsignals a framing error while preserving any stalled byte.\n\nTesting goals still of interest:\n- overrun_then_ready: While stalled, receive two bytes and then accept the replacement byte.\n- stall_bad_overrun_drain: Stall, send a good byte, send a bad stop frame, send a good byte, then release ready.\n- bad_abort_consecutive: Send a bad stop frame, abort a frame, then receive two consecutive good frames.\n\nGenerate up to 2 distinct test sequences, around 8\u201314 operations each. Each test starts from reset. Combine goals when possible. Return only a JSON object {\"sequences\":[[{\"op\":\"...\"}]]}, with no additional fields or explanations."
+          }
+        ],
+        "seed": 691,
+        "temperature": 0.2,
+        "max_tokens": 630,
+        "stream": false,
+        "response_format": {
+          "type": "json_schema",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "sequences": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 2,
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "op": {
+                            "enum": [
+                              "idle",
+                              "ready",
+                              "reset",
+                              "stall"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "op"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "op": {
+                            "enum": [
+                              "abort",
+                              "bad_stop",
+                              "byte"
+                            ]
+                          },
+                          "data": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 255
+                          }
+                        },
+                        "required": [
+                          "op",
+                          "data"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 24
+                }
+              }
+            },
+            "required": [
+              "sequences"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "decisions": [
+        {
+          "status": "valid",
+          "operations": [
+            {
+              "op": "reset"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            }
+          ]
+        },
+        {
+          "status": "duplicate",
+          "operations": [
+            {
+              "op": "reset"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            },
+            {
+              "op": "idle"
+            }
+          ]
+        }
+      ],
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\n    \"sequences\": [\n        [\n            {\"op\": \"reset\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"}\n        ],\n        [\n            {\"op\": \"reset\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"},\n            {\"op\": \"idle\"}\n        ]\n    ]\n}"
+            }
+          }
+        ],
+        "created": 1796623907,
+        "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+        "system_fingerprint": "b13032-845648f8a",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 162,
+          "prompt_tokens": 270,
+          "total_tokens": 432,
+          "prompt_tokens_details": {
+            "cached_tokens": 269
+          }
+        },
+        "id": "chatcmpl-sNnD39JHCQabXdTweyVNV4K6tnayeXx1",
+        "timings": {
+          "cache_n": 269,
+          "prompt_n": 1,
+          "prompt_ms": 15.758,
+          "prompt_per_token_ms": 15.758,
+          "prompt_per_second": 63.4598299276558,
+          "predicted_n": 162,
+          "predicted_ms": 2516.281,
+          "predicted_per_token_ms": 15.629074534161491,
+          "predicted_per_second": 63.98331505900971
+        }
+      },
+      "provider_charge_usd": 0,
+      "inference_seconds": 2.5357528339955024,
+      "total_seconds": 2.5358012079959735,
+      "stage": "llm_initial",
+      "completed_seconds": 2.535814250004478
+    }
+  ],
+  "host_elapsed_seconds": 2.684912875003647
+}

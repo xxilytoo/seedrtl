@@ -1,0 +1,21 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "basic",
+      "seed": null,
+      "operations_requested": 4,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 50
+}

@@ -1,0 +1,73 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "basic",
+      "seed": null,
+      "operations_requested": 4,
+      "operations_executed": 4,
+      "simulation_time_ns": 50,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "boundaries",
+      "seed": null,
+      "operations_requested": 15,
+      "operations_executed": 15,
+      "simulation_time_ns": 160,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "reset",
+      "seed": null,
+      "operations_requested": 8,
+      "operations_executed": 8,
+      "simulation_time_ns": 90,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "write_accepted"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "mixed",
+      "seed": null,
+      "operations_requested": 6,
+      "operations_executed": 6,
+      "simulation_time_ns": 70,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 370
+}

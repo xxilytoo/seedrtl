@@ -1,0 +1,266 @@
+{
+  "sequence_results": [
+    {
+      "sequence": "random-001",
+      "seed": 2948310827285095086,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-002",
+      "seed": 6139598613097924848,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-003",
+      "seed": 16752603960499458397,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-004",
+      "seed": 17390975985522486876,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-005",
+      "seed": 14950707571439969477,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-006",
+      "seed": 14553083996229336033,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-007",
+      "seed": 10134641894902175615,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-008",
+      "seed": 12796227358989896932,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-009",
+      "seed": 3798958371495990440,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-010",
+      "seed": 16220006897824637645,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-011",
+      "seed": 7759035699999844549,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "status": "pass"
+    },
+    {
+      "sequence": "random-012",
+      "seed": 18327472584804963130,
+      "operations_requested": 48,
+      "operations_executed": 48,
+      "simulation_time_ns": 490,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "write_accepted"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 5880
+}

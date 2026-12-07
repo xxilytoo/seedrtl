@@ -1,0 +1,32 @@
+{
+  "duts": [
+    "fifo",
+    "uart"
+  ],
+  "arms": [
+    "random",
+    "guided",
+    "initial",
+    "feedback"
+  ],
+  "seeds": [
+    689,
+    690,
+    691,
+    692,
+    693
+  ],
+  "budget_seconds": 16.0,
+  "warmup": 12,
+  "length": 16,
+  "llm_initial_seeds": 2,
+  "stall_seconds": 0.65,
+  "feedback_min_remaining": 5.0,
+  "call_timeout": 9.0,
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "endpoint": "http://127.0.0.1:18089/v1/chat/completions",
+  "dut": "uart",
+  "variant": "fault",
+  "arm": "feedback",
+  "seed": 689
+}

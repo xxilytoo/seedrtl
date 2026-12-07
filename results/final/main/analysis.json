@@ -1,0 +1,590 @@
+{
+  "budget_seconds": 16.0,
+  "runs": 80,
+  "by_dut": {
+    "fifo": {
+      "random": {
+        "n": 5,
+        "coverage_median_min_max": [
+          17,
+          17,
+          18
+        ],
+        "coverage_total": 19,
+        "auc_median_min_max": [
+          0.8927344871247586,
+          0.878976115953456,
+          0.906445265470163
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          0.14219472807532219,
+          0.060055161648338795,
+          0.16968137084519475
+        ],
+        "tests_median_min_max": [
+          23978,
+          23821,
+          24235
+        ],
+        "retained_median_min_max": [
+          0,
+          0,
+          0
+        ],
+        "model_seconds_median_min_max": [
+          0,
+          0,
+          0
+        ],
+        "model_totals": {
+          "calls": 0,
+          "feedback_calls": 0,
+          "model_valid": 0,
+          "model_duplicate": 0,
+          "model_invalid": 0,
+          "call_errors": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "model_first_hits": 0
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          0.0007196670048870146,
+          0.0005488329916261137,
+          0.001057249988662079
+        ],
+        "difficult": {
+          "full_reset_refill": {
+            "hits": 5,
+            "seconds_median_min_max": [
+              0.36845162499230355,
+              0.010351500008255243,
+              1.5493081249878742
+            ]
+          },
+          "fill_drain_refill": {
+            "hits": 3,
+            "seconds_median_min_max": [
+              9.879236375010805,
+              4.4025368750153575,
+              10.381830541009549
+            ]
+          },
+          "edge_values_after_full_reset": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      },
+      "guided": {
+        "n": 5,
+        "coverage_median_min_max": [
+          14,
+          14,
+          16
+        ],
+        "coverage_total": 19,
+        "auc_median_min_max": [
+          0.7367813878781339,
+          0.7367600605949088,
+          0.8406059410298392
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tests_median_min_max": [
+          24238,
+          23846,
+          24645
+        ],
+        "retained_median_min_max": [
+          4,
+          3,
+          5
+        ],
+        "model_seconds_median_min_max": [
+          0,
+          0,
+          0
+        ],
+        "model_totals": {
+          "calls": 0,
+          "feedback_calls": 0,
+          "model_valid": 0,
+          "model_duplicate": 0,
+          "model_invalid": 0,
+          "call_errors": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "model_first_hits": 0
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          0.0007650829793419689,
+          0.000530249992152676,
+          0.0010471670248080045
+        ],
+        "difficult": {
+          "full_reset_refill": {
+            "hits": 2,
+            "seconds_median_min_max": [
+              0.2543082295014756,
+              0.08887929198681377,
+              0.4197371670161374
+            ]
+          },
+          "fill_drain_refill": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          },
+          "edge_values_after_full_reset": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      },
+      "initial": {
+        "n": 5,
+        "coverage_median_min_max": [
+          15,
+          14,
+          17
+        ],
+        "coverage_total": 19,
+        "auc_median_min_max": [
+          0.34460399026283994,
+          0.32201345201907605,
+          0.4556719126876966
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          -0.4147466085758328,
+          -0.4445093390959779,
+          -0.30800414253893615
+        ],
+        "tests_median_min_max": [
+          10601,
+          10510,
+          12124
+        ],
+        "retained_median_min_max": [
+          4,
+          3,
+          5
+        ],
+        "model_seconds_median_min_max": [
+          9.004099083016627,
+          7.827442082983907,
+          9.004957208002452
+        ],
+        "model_totals": {
+          "calls": 5,
+          "feedback_calls": 0,
+          "model_valid": 2,
+          "model_duplicate": 2,
+          "model_invalid": 0,
+          "call_errors": 3,
+          "input_tokens": 488,
+          "output_tokens": 964,
+          "model_first_hits": 24
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          7.649558750010328,
+          7.453852457983885,
+          9.005905208003242
+        ],
+        "difficult": {
+          "full_reset_refill": {
+            "hits": 3,
+            "seconds_median_min_max": [
+              8.191486124997027,
+              7.929906999983359,
+              9.119425792014226
+            ]
+          },
+          "fill_drain_refill": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          },
+          "edge_values_after_full_reset": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      },
+      "feedback": {
+        "n": 5,
+        "coverage_median_min_max": [
+          16,
+          16,
+          17
+        ],
+        "coverage_total": 19,
+        "auc_median_min_max": [
+          0.4388281253917452,
+          0.33610909851976384,
+          0.45803488913062257
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          -0.3836870546655471,
+          -0.4426039072309083,
+          -0.2787464987475113
+        ],
+        "tests_median_min_max": [
+          4399,
+          1897,
+          6656
+        ],
+        "retained_median_min_max": [
+          5,
+          3,
+          7
+        ],
+        "model_seconds_median_min_max": [
+          13.03043958399212,
+          11.030795541999396,
+          14.69766133298981
+        ],
+        "model_totals": {
+          "calls": 10,
+          "feedback_calls": 5,
+          "model_valid": 8,
+          "model_duplicate": 3,
+          "model_invalid": 0,
+          "call_errors": 2,
+          "input_tokens": 1796,
+          "output_tokens": 2817,
+          "model_first_hits": 38
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          7.638689040992176,
+          7.28317574999528,
+          9.003982708003605
+        ],
+        "difficult": {
+          "full_reset_refill": {
+            "hits": 5,
+            "seconds_median_min_max": [
+              8.1713284580037,
+              7.309233000007225,
+              14.016987209004583
+            ]
+          },
+          "fill_drain_refill": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          },
+          "edge_values_after_full_reset": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      }
+    },
+    "uart": {
+      "random": {
+        "n": 5,
+        "coverage_median_min_max": [
+          11,
+          11,
+          11
+        ],
+        "coverage_total": 12,
+        "auc_median_min_max": [
+          0.8871639554836293,
+          0.8500257022396909,
+          0.8937433656506073
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          0.047307533603392016,
+          -0.038487242014374146,
+          0.12068882140056303
+        ],
+        "tests_median_min_max": [
+          876,
+          868,
+          888
+        ],
+        "retained_median_min_max": [
+          0,
+          0,
+          0
+        ],
+        "model_seconds_median_min_max": [
+          0,
+          0,
+          0
+        ],
+        "model_totals": {
+          "calls": 0,
+          "feedback_calls": 0,
+          "model_valid": 0,
+          "model_duplicate": 0,
+          "model_invalid": 0,
+          "call_errors": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "model_first_hits": 0
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          0.0024654159788042307,
+          0.0023164169979281723,
+          0.02646958301193081
+        ],
+        "difficult": {
+          "stall_bad_overrun_drain": {
+            "hits": 5,
+            "seconds_median_min_max": [
+              3.8210582500032615,
+              2.0759738750057295,
+              11.73196029200335
+            ]
+          },
+          "bad_abort_consecutive": {
+            "hits": 5,
+            "seconds_median_min_max": [
+              0.8668999590154272,
+              0.1961282919801306,
+              2.472450959001435
+            ]
+          },
+          "alternating_bit_burst": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      },
+      "guided": {
+        "n": 5,
+        "coverage_median_min_max": [
+          11,
+          10,
+          11
+        ],
+        "coverage_total": 12,
+        "auc_median_min_max": [
+          0.8398564218802372,
+          0.7730545442500443,
+          0.888512944254065
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tests_median_min_max": [
+          865,
+          821,
+          969
+        ],
+        "retained_median_min_max": [
+          5,
+          5,
+          6
+        ],
+        "model_seconds_median_min_max": [
+          0,
+          0,
+          0
+        ],
+        "model_totals": {
+          "calls": 0,
+          "feedback_calls": 0,
+          "model_valid": 0,
+          "model_duplicate": 0,
+          "model_invalid": 0,
+          "call_errors": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "model_first_hits": 0
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          0.002449666993925348,
+          0.002306375012267381,
+          0.026501208980334923
+        ],
+        "difficult": {
+          "stall_bad_overrun_drain": {
+            "hits": 3,
+            "seconds_median_min_max": [
+              4.373225708026439,
+              1.0690627500007395,
+              9.63627612500568
+            ]
+          },
+          "bad_abort_consecutive": {
+            "hits": 5,
+            "seconds_median_min_max": [
+              3.2807620000094175,
+              0.19685095801833086,
+              11.122690874995897
+            ]
+          },
+          "alternating_bit_burst": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      },
+      "initial": {
+        "n": 5,
+        "coverage_median_min_max": [
+          10,
+          10,
+          10
+        ],
+        "coverage_total": 12,
+        "auc_median_min_max": [
+          0.5287015464274797,
+          0.45523033852032313,
+          0.6585683852138876
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          -0.3222880976609303,
+          -0.40788079472440586,
+          -0.18128803666634963
+        ],
+        "tests_median_min_max": [
+          592,
+          525,
+          725
+        ],
+        "retained_median_min_max": [
+          5,
+          5,
+          6
+        ],
+        "model_seconds_median_min_max": [
+          5.655371375003597,
+          2.899252333008917,
+          5.745397624996258
+        ],
+        "model_totals": {
+          "calls": 5,
+          "feedback_calls": 0,
+          "model_valid": 5,
+          "model_duplicate": 5,
+          "model_invalid": 0,
+          "call_errors": 0,
+          "input_tokens": 1350,
+          "output_tokens": 1557,
+          "model_first_hits": 0
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          5.107905792014208,
+          2.5439199579996057,
+          5.708763458998874
+        ],
+        "difficult": {
+          "stall_bad_overrun_drain": {
+            "hits": 2,
+            "seconds_median_min_max": [
+              11.522289271495538,
+              11.14675070901285,
+              11.897827833978226
+            ]
+          },
+          "bad_abort_consecutive": {
+            "hits": 4,
+            "seconds_median_min_max": [
+              6.500439291994553,
+              5.786310790979769,
+              15.104363292019116
+            ]
+          },
+          "alternating_bit_burst": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      },
+      "feedback": {
+        "n": 5,
+        "coverage_median_min_max": [
+          10,
+          9,
+          10
+        ],
+        "coverage_total": 12,
+        "auc_median_min_max": [
+          0.4994557300202966,
+          0.44105399044277266,
+          0.7123053734687043
+        ],
+        "auc_delta_from_guided_median_min_max": [
+          -0.2735988142297477,
+          -0.42205714280195633,
+          -0.17620757078536076
+        ],
+        "tests_median_min_max": [
+          460,
+          367,
+          550
+        ],
+        "retained_median_min_max": [
+          5,
+          4,
+          6
+        ],
+        "model_seconds_median_min_max": [
+          8.318406874983339,
+          4.963988125993637,
+          9.556509082991397
+        ],
+        "model_totals": {
+          "calls": 10,
+          "feedback_calls": 5,
+          "model_valid": 10,
+          "model_duplicate": 5,
+          "model_invalid": 0,
+          "call_errors": 0,
+          "input_tokens": 2659,
+          "output_tokens": 2269,
+          "model_first_hits": 0
+        },
+        "fault_detected": 5,
+        "fault_runs": 5,
+        "fault_latency_median_min_max": [
+          3.3715517919918057,
+          2.54010520799784,
+          5.693340249999892
+        ],
+        "difficult": {
+          "stall_bad_overrun_drain": {
+            "hits": 2,
+            "seconds_median_min_max": [
+              14.191342791484203,
+              13.785854416986695,
+              14.596831165981712
+            ]
+          },
+          "bad_abort_consecutive": {
+            "hits": 3,
+            "seconds_median_min_max": [
+              8.958042167010717,
+              2.0278276670142077,
+              11.077675667009316
+            ]
+          },
+          "alternating_bit_burst": {
+            "hits": 0,
+            "seconds_median_min_max": null
+          }
+        }
+      }
+    }
+  }
+}

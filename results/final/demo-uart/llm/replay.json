@@ -1,0 +1,80 @@
+[
+  {
+    "operations": [
+      {
+        "op": "reset"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      },
+      {
+        "op": "idle"
+      }
+    ],
+    "bins": [],
+    "failure": null
+  }
+]

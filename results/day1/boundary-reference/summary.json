@@ -1,0 +1,134 @@
+{
+  "variant": "reference",
+  "simulator": "Icarus Verilog",
+  "rtl_parameters": {
+    "BW": 8,
+    "LGFLEN": 2,
+    "OPT_ASYNC_READ": 1,
+    "OPT_WRITE_ON_FULL": 0,
+    "OPT_READ_ON_EMPTY": 0
+  },
+  "clock_period_ns": 10,
+  "random_seed": null,
+  "sequence_count": 1,
+  "operations_requested": 15,
+  "operations_executed": 15,
+  "sequence_results": [
+    {
+      "sequence": "boundaries",
+      "seed": null,
+      "operations_requested": 15,
+      "operations_executed": 15,
+      "simulation_time_ns": 160,
+      "coverage_bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checker_failures": [],
+  "simulation_time_ns": 160,
+  "coverage": {
+    "reached": 10,
+    "total": 14,
+    "bins": [
+      {
+        "bin": "write_accepted",
+        "goal": "Successful write",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "read_accepted",
+        "goal": "Successful read",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "empty_to_nonempty",
+        "goal": "Empty to nonempty",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "nonempty_to_empty",
+        "goal": "Nonempty to empty",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "full_reached",
+        "goal": "Full reached",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "full_to_not_full",
+        "goal": "Full to not full",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "read_while_empty",
+        "goal": "Read attempt while empty",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "write_while_full",
+        "goal": "Write attempt while full",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "reset_while_empty",
+        "goal": "Explicit reset while empty",
+        "reached": false,
+        "first_sequence": null
+      },
+      {
+        "bin": "reset_with_data",
+        "goal": "Explicit reset while containing data",
+        "reached": false,
+        "first_sequence": null
+      },
+      {
+        "bin": "write_burst_then_read_burst",
+        "goal": "At least two accepted writes then two accepted reads",
+        "reached": false,
+        "first_sequence": null
+      },
+      {
+        "bin": "simultaneous_both_accepted",
+        "goal": "Simultaneous read and write, both accepted",
+        "reached": false,
+        "first_sequence": null
+      },
+      {
+        "bin": "simultaneous_while_empty",
+        "goal": "Simultaneous request while empty, write accepted",
+        "reached": true,
+        "first_sequence": "boundaries"
+      },
+      {
+        "bin": "simultaneous_while_full",
+        "goal": "Simultaneous request while full, read accepted",
+        "reached": true,
+        "first_sequence": "boundaries"
+      }
+    ]
+  },
+  "cocotb_tests": 1,
+  "cocotb_failed_tests": 0,
+  "status": "pass",
+  "overall_execution_seconds": 0.130505
+}

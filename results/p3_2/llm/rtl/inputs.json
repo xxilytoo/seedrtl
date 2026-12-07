@@ -1,0 +1,231 @@
+{
+  "sequences": [
+    {
+      "name": "llm-001",
+      "seed": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        }
+      ]
+    },
+    {
+      "name": "case-002",
+      "seed": 6139598613097924848,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        }
+      ]
+    },
+    {
+      "name": "case-003",
+      "seed": 16752603960499458397,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        }
+      ]
+    },
+    {
+      "name": "case-004",
+      "seed": 17390975985522486876,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "read_write",
+          "data": 211
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        }
+      ]
+    },
+    {
+      "name": "case-005",
+      "seed": 14950707571439969477,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 74
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        }
+      ]
+    },
+    {
+      "name": "case-006",
+      "seed": 14553083996229336033,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 255
+        }
+      ]
+    }
+  ]
+}

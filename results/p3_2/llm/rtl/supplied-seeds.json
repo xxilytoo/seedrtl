@@ -1,0 +1,42 @@
+{
+  "sequences": [
+    {
+      "name": "llm-001",
+      "seed": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 255
+        }
+      ]
+    }
+  ]
+}

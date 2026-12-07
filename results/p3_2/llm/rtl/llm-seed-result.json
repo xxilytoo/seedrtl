@@ -1,0 +1,21 @@
+{
+  "seed": "llm-001",
+  "status": "pass",
+  "coverage_bins": [
+    "empty_to_nonempty",
+    "full_reached",
+    "full_to_not_full",
+    "read_accepted",
+    "simultaneous_both_accepted",
+    "simultaneous_while_full",
+    "write_accepted",
+    "write_while_full"
+  ],
+  "targets_reached": [
+    "simultaneous_while_full"
+  ],
+  "retained": true,
+  "descendants_executed": 5,
+  "trial_status": "pass",
+  "trial_coverage": 10
+}

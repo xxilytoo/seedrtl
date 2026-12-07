@@ -1,0 +1,6 @@
+[
+  {"op": "write", "data": 10},
+  {"op": "write", "data": 20},
+  {"op": "read"},
+  {"op": "read"}
+]

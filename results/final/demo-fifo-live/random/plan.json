@@ -1,0 +1,65 @@
+{
+  "dut": "fifo",
+  "variant": "reference",
+  "sequences": [
+    [
+      {
+        "op": "read"
+      },
+      {
+        "op": "read_write",
+        "data": 203
+      },
+      {
+        "op": "write",
+        "data": 225
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "data": 141
+      },
+      {
+        "op": "read_write",
+        "data": 26
+      },
+      {
+        "op": "write",
+        "data": 144
+      },
+      {
+        "op": "write",
+        "data": 135
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "data": 0
+      },
+      {
+        "op": "write",
+        "data": 196
+      },
+      {
+        "op": "read_write",
+        "data": 1
+      },
+      {
+        "op": "reset"
+      }
+    ]
+  ]
+}

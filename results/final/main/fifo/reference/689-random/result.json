@@ -1,0 +1,1410 @@
+{
+  "elapsed_seconds": 16.000795291998656,
+  "tests": 24235,
+  "over_budget_tests": 1,
+  "bins": [
+    "blocked_write_drain",
+    "empty_to_nonempty",
+    "fill_drain_refill",
+    "full_reached",
+    "full_reset_refill",
+    "full_to_not_full",
+    "nonempty_to_empty",
+    "read_accepted",
+    "read_while_empty",
+    "reset_while_empty",
+    "reset_with_data",
+    "simultaneous_both_accepted",
+    "simultaneous_while_empty",
+    "simultaneous_while_full",
+    "write_accepted",
+    "write_burst_then_read_burst",
+    "write_while_full"
+  ],
+  "coverage_total": 19,
+  "first_hits": {
+    "empty_to_nonempty": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "full_reached": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "full_to_not_full": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "read_accepted": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "read_while_empty": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "reset_while_empty": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "simultaneous_both_accepted": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "simultaneous_while_full": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "write_accepted": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "write_while_full": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 72
+        },
+        {
+          "op": "write",
+          "data": 113
+        },
+        {
+          "op": "read_write",
+          "data": 236
+        },
+        {
+          "op": "write",
+          "data": 196
+        },
+        {
+          "op": "read_write",
+          "data": 82
+        },
+        {
+          "op": "write",
+          "data": 0
+        },
+        {
+          "op": "write",
+          "data": 99
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 23
+        },
+        {
+          "op": "write",
+          "data": 81
+        },
+        {
+          "op": "write",
+          "data": 77
+        },
+        {
+          "op": "read_write",
+          "data": 174
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "read_accepted",
+        "read_while_empty",
+        "reset_while_empty",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.0020998750114813447,
+      "coverage_after": 10
+    },
+    "nonempty_to_empty": {
+      "test": 2,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 9
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 172
+        },
+        {
+          "op": "read_write",
+          "data": 173
+        },
+        {
+          "op": "write",
+          "data": 74
+        },
+        {
+          "op": "write",
+          "data": 103
+        },
+        {
+          "op": "read_write",
+          "data": 97
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 43
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 167
+        },
+        {
+          "op": "read"
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "failure": null,
+      "seconds": 0.002751374995568767,
+      "coverage_after": 13
+    },
+    "reset_with_data": {
+      "test": 2,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 9
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 172
+        },
+        {
+          "op": "read_write",
+          "data": 173
+        },
+        {
+          "op": "write",
+          "data": 74
+        },
+        {
+          "op": "write",
+          "data": 103
+        },
+        {
+          "op": "read_write",
+          "data": 97
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 43
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 167
+        },
+        {
+          "op": "read"
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "failure": null,
+      "seconds": 0.002751374995568767,
+      "coverage_after": 13
+    },
+    "simultaneous_while_empty": {
+      "test": 2,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 9
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 172
+        },
+        {
+          "op": "read_write",
+          "data": 173
+        },
+        {
+          "op": "write",
+          "data": 74
+        },
+        {
+          "op": "write",
+          "data": 103
+        },
+        {
+          "op": "read_write",
+          "data": 97
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 43
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read_write",
+          "data": 167
+        },
+        {
+          "op": "read"
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_empty",
+        "write_accepted"
+      ],
+      "failure": null,
+      "seconds": 0.002751374995568767,
+      "coverage_after": 13
+    },
+    "write_burst_then_read_burst": {
+      "test": 5,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 17
+        },
+        {
+          "op": "write",
+          "data": 189
+        },
+        {
+          "op": "write",
+          "data": 193
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 80
+        },
+        {
+          "op": "write",
+          "data": 227
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 134
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 235
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 100
+        },
+        {
+          "op": "write",
+          "data": 159
+        },
+        {
+          "op": "read"
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "reset_with_data",
+        "write_accepted",
+        "write_burst_then_read_burst"
+      ],
+      "failure": null,
+      "seconds": 0.004564500006381422,
+      "coverage_after": 14
+    },
+    "full_reset_refill": {
+      "test": 14,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 158
+        },
+        {
+          "op": "write",
+          "data": 37
+        },
+        {
+          "op": "write",
+          "data": 222
+        },
+        {
+          "op": "write",
+          "data": 50
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "write",
+          "data": 47
+        },
+        {
+          "op": "write",
+          "data": 15
+        },
+        {
+          "op": "write",
+          "data": 36
+        },
+        {
+          "op": "read_write",
+          "data": 97
+        },
+        {
+          "op": "write",
+          "data": 234
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 159
+        },
+        {
+          "op": "read_write",
+          "data": 170
+        },
+        {
+          "op": "read_write",
+          "data": 17
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "full_reached",
+        "full_reset_refill",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "reset_with_data",
+        "simultaneous_both_accepted",
+        "simultaneous_while_full",
+        "write_accepted",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.010351500008255243,
+      "coverage_after": 15
+    },
+    "blocked_write_drain": {
+      "test": 537,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 238
+        },
+        {
+          "op": "write",
+          "data": 64
+        },
+        {
+          "op": "write",
+          "data": 214
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 153
+        },
+        {
+          "op": "write",
+          "data": 160
+        },
+        {
+          "op": "write",
+          "data": 97
+        },
+        {
+          "op": "write",
+          "data": 235
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 74
+        },
+        {
+          "op": "read_write",
+          "data": 65
+        },
+        {
+          "op": "read"
+        }
+      ],
+      "bins": [
+        "blocked_write_drain",
+        "empty_to_nonempty",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "simultaneous_both_accepted",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 0.34455500001786277,
+      "coverage_after": 16
+    },
+    "fill_drain_refill": {
+      "test": 6660,
+      "origin": "random",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "read_write",
+          "data": 14
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 98
+        },
+        {
+          "op": "write",
+          "data": 34
+        },
+        {
+          "op": "write",
+          "data": 205
+        },
+        {
+          "op": "write",
+          "data": 63
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 171
+        },
+        {
+          "op": "write",
+          "data": 161
+        },
+        {
+          "op": "write",
+          "data": 37
+        },
+        {
+          "op": "write",
+          "data": 109
+        },
+        {
+          "op": "write",
+          "data": 78
+        },
+        {
+          "op": "write",
+          "data": 75
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "fill_drain_refill",
+        "full_reached",
+        "full_to_not_full",
+        "nonempty_to_empty",
+        "read_accepted",
+        "read_while_empty",
+        "simultaneous_while_empty",
+        "write_accepted",
+        "write_burst_then_read_burst",
+        "write_while_full"
+      ],
+      "failure": null,
+      "seconds": 4.4025368750153575,
+      "coverage_after": 17
+    }
+  },
+  "first_failure": null,
+  "retained": 0,
+  "useful": [],
+  "model_calls": [],
+  "host_elapsed_seconds": 16.18890387500869
+}

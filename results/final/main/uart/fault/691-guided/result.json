@@ -1,0 +1,98 @@
+{
+  "elapsed_seconds": 0.002463917015120387,
+  "tests": 1,
+  "over_budget_tests": 0,
+  "bins": [],
+  "coverage_total": 12,
+  "first_hits": {},
+  "first_failure": {
+    "test": 1,
+    "origin": "warmup",
+    "parent": null,
+    "mutation": null,
+    "operations": [
+      {
+        "op": "reset"
+      },
+      {
+        "op": "bad_stop",
+        "data": 95
+      },
+      {
+        "op": "byte",
+        "data": 113
+      },
+      {
+        "op": "bad_stop",
+        "data": 175
+      },
+      {
+        "op": "byte",
+        "data": 82
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 111
+      },
+      {
+        "op": "ready"
+      },
+      {
+        "op": "bad_stop",
+        "data": 143
+      },
+      {
+        "op": "byte",
+        "data": 250
+      },
+      {
+        "op": "byte",
+        "data": 57
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "stall"
+      },
+      {
+        "op": "byte",
+        "data": 62
+      },
+      {
+        "op": "byte",
+        "data": 189
+      }
+    ],
+    "bins": [],
+    "failure": {
+      "operation_index": 1,
+      "cycle": 98,
+      "expected": {
+        "received": [],
+        "errors": [
+          "frame"
+        ],
+        "pending": null
+      },
+      "actual": {
+        "received": [],
+        "errors": [],
+        "pending": null,
+        "busy_seen": true
+      }
+    },
+    "seconds": 0.0023463340185116976,
+    "coverage_after": 0
+  },
+  "retained": 0,
+  "useful": [],
+  "model_calls": [],
+  "host_elapsed_seconds": 0.14393679198110476
+}

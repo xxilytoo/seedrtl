@@ -1,0 +1,295 @@
+{
+  "elapsed_seconds": 0.0006332499906420708,
+  "tests": 1,
+  "over_budget_tests": 0,
+  "bins": [
+    "empty_to_nonempty",
+    "write_accepted"
+  ],
+  "coverage_total": 19,
+  "first_hits": {
+    "empty_to_nonempty": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 143
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 56
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 3
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 223
+        },
+        {
+          "op": "read_write",
+          "data": 230
+        },
+        {
+          "op": "write",
+          "data": 13
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "write",
+          "data": 141
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "read_write",
+          "data": 127
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "failure": {
+        "operation_index": 2,
+        "errors": [
+          {
+            "stage": "after_edge",
+            "port": "o_full",
+            "expected": 0,
+            "actual": 1
+          }
+        ],
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 143
+        }
+      },
+      "seconds": 0.0005488329916261137,
+      "coverage_after": 2
+    },
+    "write_accepted": {
+      "test": 1,
+      "origin": "warmup",
+      "parent": null,
+      "mutation": null,
+      "operations": [
+        {
+          "op": "write",
+          "data": 143
+        },
+        {
+          "op": "write",
+          "data": 30
+        },
+        {
+          "op": "write",
+          "data": 56
+        },
+        {
+          "op": "read_write",
+          "data": 255
+        },
+        {
+          "op": "read"
+        },
+        {
+          "op": "write",
+          "data": 3
+        },
+        {
+          "op": "write",
+          "data": 122
+        },
+        {
+          "op": "reset"
+        },
+        {
+          "op": "write",
+          "data": 223
+        },
+        {
+          "op": "read_write",
+          "data": 230
+        },
+        {
+          "op": "write",
+          "data": 13
+        },
+        {
+          "op": "write",
+          "data": 66
+        },
+        {
+          "op": "write",
+          "data": 102
+        },
+        {
+          "op": "write",
+          "data": 141
+        },
+        {
+          "op": "write",
+          "data": 55
+        },
+        {
+          "op": "read_write",
+          "data": 127
+        }
+      ],
+      "bins": [
+        "empty_to_nonempty",
+        "write_accepted"
+      ],
+      "failure": {
+        "operation_index": 2,
+        "errors": [
+          {
+            "stage": "after_edge",
+            "port": "o_full",
+            "expected": 0,
+            "actual": 1
+          }
+        ],
+        "after_edge": {
+          "o_empty": 0,
+          "o_full": 1,
+          "o_fill": 3,
+          "o_data": 143
+        }
+      },
+      "seconds": 0.0005488329916261137,
+      "coverage_after": 2
+    }
+  },
+  "first_failure": {
+    "test": 1,
+    "origin": "warmup",
+    "parent": null,
+    "mutation": null,
+    "operations": [
+      {
+        "op": "write",
+        "data": 143
+      },
+      {
+        "op": "write",
+        "data": 30
+      },
+      {
+        "op": "write",
+        "data": 56
+      },
+      {
+        "op": "read_write",
+        "data": 255
+      },
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "data": 3
+      },
+      {
+        "op": "write",
+        "data": 122
+      },
+      {
+        "op": "reset"
+      },
+      {
+        "op": "write",
+        "data": 223
+      },
+      {
+        "op": "read_write",
+        "data": 230
+      },
+      {
+        "op": "write",
+        "data": 13
+      },
+      {
+        "op": "write",
+        "data": 66
+      },
+      {
+        "op": "write",
+        "data": 102
+      },
+      {
+        "op": "write",
+        "data": 141
+      },
+      {
+        "op": "write",
+        "data": 55
+      },
+      {
+        "op": "read_write",
+        "data": 127
+      }
+    ],
+    "bins": [
+      "empty_to_nonempty",
+      "write_accepted"
+    ],
+    "failure": {
+      "operation_index": 2,
+      "errors": [
+        {
+          "stage": "after_edge",
+          "port": "o_full",
+          "expected": 0,
+          "actual": 1
+        }
+      ],
+      "after_edge": {
+        "o_empty": 0,
+        "o_full": 1,
+        "o_fill": 3,
+        "o_data": 143
+      }
+    },
+    "seconds": 0.0005488329916261137,
+    "coverage_after": 2
+  },
+  "retained": 0,
+  "useful": [],
+  "model_calls": [],
+  "host_elapsed_seconds": 0.1508315420069266
+}

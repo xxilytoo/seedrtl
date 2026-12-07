@@ -1,0 +1,27 @@
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/.venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 0
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /Users/schin/Documents/Codex/2026-12-03/files-mentioned-by-the-user-csce/outputs/seedrtl/.venv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running verification.cocotb_fifo.check_fifo_sequences (1/1)
+   490.00ns INFO     cocotb.sfifo                       random-001: pass (48/48 operations, 13 bins)
+   980.00ns INFO     cocotb.sfifo                       random-002: pass (48/48 operations, 11 bins)
+  1470.00ns INFO     cocotb.sfifo                       random-003: pass (48/48 operations, 13 bins)
+  1960.00ns INFO     cocotb.sfifo                       random-004: pass (48/48 operations, 11 bins)
+  2450.00ns INFO     cocotb.sfifo                       random-005: pass (48/48 operations, 11 bins)
+  2940.00ns INFO     cocotb.sfifo                       random-006: pass (48/48 operations, 13 bins)
+  3430.00ns INFO     cocotb.sfifo                       random-007: pass (48/48 operations, 10 bins)
+  3920.00ns INFO     cocotb.sfifo                       random-008: pass (48/48 operations, 12 bins)
+  4410.00ns INFO     cocotb.sfifo                       random-009: pass (48/48 operations, 14 bins)
+  4900.00ns INFO     cocotb.sfifo                       random-010: pass (48/48 operations, 12 bins)
+  5390.00ns INFO     cocotb.sfifo                       random-011: pass (48/48 operations, 10 bins)
+  5880.00ns INFO     cocotb.sfifo                       random-012: pass (48/48 operations, 10 bins)
+  5880.00ns INFO     cocotb.regression                  verification.cocotb_fifo.check_fifo_sequences passed
+  5880.00ns INFO     cocotb.regression                  *******************************************************************************************************
+                                                        ** TEST                                           STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *******************************************************************************************************
+                                                        ** verification.cocotb_fifo.check_fifo_sequences   PASS        5880.00           0.02     246231.11  **
+                                                        *******************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                5880.00           0.02     241379.89  **
+                                                        *******************************************************************************************************
